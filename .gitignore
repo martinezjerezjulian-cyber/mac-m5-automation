@@ -1,0 +1,19 @@
+﻿# Temporales y sistema
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Secretos y claves (nunca subir en texto plano)
+.env
+.env.*
+!.env.example
+*secret*
+*token*
+*key*
+id_ed25519*
+*.pem
+*.key
+*.plist

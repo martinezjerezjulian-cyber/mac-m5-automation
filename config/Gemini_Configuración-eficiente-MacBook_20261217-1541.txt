@@ -1,0 +1,1796 @@
+From: https://gemini.google.com/app/4c8778557349c01d?hl=es-ES
+
+
+
+you asked
+
+message time: 2026-12-16 23:58:56
+
+Como configurar el maclbook Air m5 512 GB y 24 gb de RAM de la manera más eficiente y productiva para mi de manera tan automática como sea posible
+
+
+gemini response
+
+Este es mi plan para abordar el tema. Dime si quieres que haga algún cambio.
+http://googleusercontent.com/deep_research_confirmation_content/0
+
+
+you asked
+
+message time: 2026-12-17 00:03:09
+
+Empezar la investigación
+
+
+gemini response
+
+I've completed your research. Feel free to ask me follow-up questions or request changes.
+
+Configuración Automática MacBook Air M5
+
+Guía automatizada de configuración y eficiencia para tu MacBook Air M5 (24 GB / 512 GB)
+
+La forma más eficiente, productiva y automática de configurar un MacBook Air M5 con 24 GB de memoria unificada y 512 GB de SSD consiste en construir tu equipo en cuatro capas reproducibles: primero, actualizar y asegurar la base nativa en macOS 27.3 Golden Gate (publicado el 14 de diciembre de 2026) ; segundo, desplegar todas tus aplicaciones y preferencias del sistema con un solo comando mediante Homebrew (Brewfile), chezmoi y un script idempotente de defaults write ; tercero, delegar la rutina diaria en automatizaciones personales de Atajos, Modos de Concentración con filtros y Siri AI ; y cuarto, dejar en piloto automático las actualizaciones de software (domt4/autoupdate o topgrade), el límite nativo de carga de batería al 80 % y una estrategia de copias de seguridad 3-2-1 . Configurar el Mac a mano te condena a repetir el mismo proceso en cada reinstalación o cambio de portátil; declararlo hoy en archivos versionados permite reconstruir el entorno completo de forma desatendida y mantenerlo ágil durante años .
+
+Antes de ejecutar el primer comando, conviene tener en cuenta cuatro particularidades reales de diciembre de 2026 en España que dejan obsoletas muchas guías anteriores. En primer lugar, a diferencia de las unidades vendidas en Estados Unidos o Latinoamérica (que incluyen el nuevo adaptador dinámico de 40 W con pico de 60 W) , el MacBook Air M5 comercializado en España incluye el cable USB-C a MagSafe 3 de 2 metros pero no trae cargador en la caja; necesitarás una fuente USB-PD de al menos 30 W (modelo de 13 pulgadas) o 35 W (15 pulgadas), o de 70 W o superior para disfrutar de carga rápida del 50 % en 30 minutos . En segundo lugar, a diferencia del iPhone y el iPad —que siguen bloqueados por la Ley de Mercados Digitales (DMA) de la Unión Europea—, Siri AI (en beta) ya está disponible oficialmente en español en los Mac en España desde macOS 27.2 , mientras que Duplicación del iPhone (iPhone Mirroring) y las Actividades en directo del iPhone siguen sin estar disponibles en la UE . En tercer lugar, macOS 27 es la última versión con soporte general de Rosetta 2, ya que Apple ha confirmado que a partir de macOS 28 la traducción de código Intel quedará restringida únicamente a ciertos juegos antiguos sin mantenimiento; por tanto, debes instalar exclusivamente software nativo de Apple Silicon . Por último, evita instalar «limpiadores de RAM»: macOS aprovecha deliberadamente la memoria unificada libre como caché para acelerar el sistema, y forzar purgas artificiales empeora la respuesta y genera intercambio innecesario en el SSD .
+
+
+1. Tu hardware manda: cómo el M5 (24 GB / 512 GB) dicta la configuración
+
+Tu combinación de 24 GB de memoria unificada y 512 GB de SSD ocupa el punto óptimo del MacBook Air M5 lanzado en marzo de 2026 . Incluso si has comprado la versión de 13 pulgadas, ampliar la RAM por encima de los 16 GB base desbloquea automáticamente la configuración completa del chip M5 con CPU de 10 núcleos (4 supernúcleos y 6 de eficiencia) y GPU de 10 núcleos —que viene de serie en el modelo de 15 pulgadas—, acompañada de los nuevos aceleradores neuronales integrados en cada núcleo de GPU, un Neural Engine de 16 núcleos y un ancho de banda de memoria unificada de 153 GB/s (un 28 % más que los 120 GB/s del M4) . La ficha técnica se completa con un SSD PCIe 4.0 de velocidad duplicada frente a la generación anterior, el chip inalámbrico N1 de Apple con Wi-Fi 7 y Bluetooth 6, y soporte simultáneo para hasta dos monitores externos 6K a 60 Hz (o 4K a 144 Hz) además de la pantalla integrada, incluso conectando ambos a través de un único dock Thunderbolt 4 .
+
+http://googleusercontent.com/visual_element_0
+
+Para diseñar una configuración realmente eficiente, la cifra más determinante no es el rendimiento en ráfaga —donde análisis independientes de Computerworld, Tom's Hardware y Tom's Guide miden entre 4.103 y 4.191 puntos en un núcleo y 17.067–17.276 en multinúcleo en Geekbench 6 —, sino la envolvente térmica del chasis sin ventiladores. Las pruebas de Notebookcheck en el Air de 13 pulgadas registran ráfagas de 24 W que descienden a 9 W sostenidos tras un par de minutos de carga máxima continua , mientras que las mediciones recogidas por GadgetsNow para el Air de 15 pulgadas muestran 23 W iniciales y 11 W sostenidos . Aunque el portátil trabaja en silencio absoluto y sin acumulación interna de polvo , cualquier proceso residente poco eficiente (contenedores clásicos con VM pesada, apps Electron mal optimizadas o agentes de sincronización desbocados) agota ese margen térmico, calienta el teclado y recorta la autonomía real —que Apple cifra en hasta 15 horas de web inalámbrica y 18 horas de vídeo, y que laboratorios como Tom's Hardware (15 h 28 min en navegación) y Macworld (18 h 24 min en reproducción de vídeo a 150 nits) sitúan en esa misma banda —. En cuanto al SSD interno de 512 GB, las mediciones de Blackmagic Disk Speed Test publicadas por TechRadar, tbreak y Notebookcheck alcanzan entre 6.459 y 6.498 MB/s en escritura y 6.473–6.702 MB/s en lectura, casi el doble que la generación M4 . El reto con este disco no es su velocidad, sino evitar que cachés, instantáneas locales y modelos de IA saturen su capacidad.
+
+Aspecto clave (diciembre de 2026) Situación real en España (UE) Impacto directo en tu configuración
+Sistema operativo vigente macOS 27.3 Golden Gate (compilación 26C62, lanzado el 14 dic. 2026) Actualiza antes de instalar nada: incluye mejoras de rendimiento, pestañas verticales y modo oscuro adaptativo en Safari, acciones masivas en Siri AI y 268 correcciones de vulnerabilidades (recuento de BetaProfile) .
+Siri AI y Apple Intelligence Disponible en español en Mac desde macOS 27.2 (en beta); bloqueado en iPhone, iPad y Watch en la UE Actívalo en Ajustes del Sistema → Siri → Probar Siri AI . Los modelos en servidor tienen límites diarios de uso .
+Duplicación del iPhone (iPhone Mirroring) No disponible en España/UE por incertidumbre regulatoria de la DMA No pierdas tiempo buscándolo; apóyate en Receptor AirPlay (solo vista), Portapapeles Universal, Handoff, AirDrop y llamadas/SMS desde el Mac .
+Actividades en directo en barra de menús Las del iPhone están bloqueadas en la UE, pero las nativas del Mac (En reproducción, FaceTime, AirDrop, Temporizadores) llegan en macOS 27.3 Aprovecha los indicadores nativos sin añadir utilidades de terceros redundantes .
+Cargador incluido en caja No incluido en España (solo cable USB-C a MagSafe 3 de 2 m) Emplea un adaptador USB-PD de 70 W o superior (o un dock Thunderbolt con Power Delivery) para carga rápida y escritorio de un solo cable .
+Compatibilidad Intel (Rosetta 2) macOS 27 es la última versión con soporte general de Rosetta 2 (macOS 28 lo limitará a juegos antiguos sin mantenimiento) Instala solo apps ARM64 nativas; sustituye controladores de impresora Intel antiguos por AirPrint .
+
+
+2. Fase cero: arranque limpio, actualizaciones críticas y seguridad sin fricción
+
+Al estrenar el MacBook Air M5, el primer punto de decisión es usar el Asistente de Migración o partir de una instalación limpia. Conviene desmontar un mito extendido: en la arquitectura moderna de macOS, el Asistente de Migración no «corrompe el sistema operativo», porque el volumen del sistema está sellado y solo se copian el directorio de usuario, /Applications y los ajustes de Library . Aun así, el Asistente de Migración no hace limpieza: arrastra años de preferencias acumuladas, servicios en segundo plano y software que quizá ya no usas . Por ello, si vienes de un Mac Intel, de un PC con Windows o de un Mac antiguo saturado de programas, la configuración limpia es claramente superior, sobre todo ahora que Rosetta 2 se acerca a su retirada general en macOS 28 . En cambio, si vienes de un Mac Apple Silicon reciente y ordenado con licencias complejas (como bibliotecas de plugins de audio), migrar por cable Thunderbolt ahorra jornadas enteras; basta con actualizar primero el M5 a macOS 27.3 y auditar después qué aplicaciones siguen siendo Intel en Ajustes del Sistema → General → Información → Apps basadas en Intel .
+
+Una vez dentro del escritorio, completa esta lista de verificación inicial antes de lanzar la automatización por terminal:
+
+Actualiza a macOS 27.3 Golden Gate: abre Ajustes del Sistema → General → Actualización de software . El MacBook Air M5 se envió de fábrica con macOS 26 Tahoe , y saltar directamente a 27.3 aporta el planificador de CPU optimizado, el deslizador de contraste de Liquid Glass, Siri AI en español y los parches de seguridad de diciembre de 2026 .
+Activa FileVault sin penalización de rendimiento: en los SSD internos de Apple Silicon, el cifrado hardware XTS-AES-256 funciona de forma continua entre el SSD y la memoria mediante el Secure Enclave sin coste apreciable de velocidad . Activar FileVault envuelve la clave de volumen existente con tu contraseña sin recifrar el disco (en cambio, los discos externos cifrados en APFS no usan el Secure Enclave y pueden mostrar una ligera merma en escritura según el hub) . Precaución indispensable: guarda tu clave de recuperación en un gestor de contraseñas o soporte físico seguro; si pierdes contraseña y clave de recuperación, tus datos serán irrecuperables incluso para Apple .
+Asegura las actualizaciones silenciosas de seguridad: en Ajustes del Sistema → General → Actualización de software → botón (i) junto a Actualizaciones automáticas, activa Instalar archivos de datos del sistema y actualizaciones de seguridad; después entra en Privacidad y seguridad → Mejoras de seguridad en segundo plano y confirma que Instalar automáticamente esté activado .
+Configura el límite nativo de carga al 80 %: desde macOS 26.4 Apple incorporó un limitador nativo entre el 80 % y el 100 % para Apple Silicon . Entra en Ajustes del Sistema → Batería → botón (i) junto a Carga, elige 80 % si sueles trabajar conectado a la corriente y desactiva «Carga optimizada» para evitar conflictos sobre el controlador de carga . Comportamiento esperado en macOS 27: según la documentación de Apple y el análisis técnico de 1dot.ai, el firmware lanza un ciclo automático de calibración (DOD0) cada pocos días si no se actualiza la lectura en reposo, cargando la batería al 100 % durante unas horas por encima de cualquier limitador (incluido el nativo) . Es intencionado y no debes editar com.apple.powerd.batterygauging.plist; solo necesitarás AlDente (v1.40.1 o superior) o batt si deseas un límite inferior al 80 % o descarga automática tras la calibración .
+Afina legibilidad, Siri AI, Contraseñas y Safari 27.3: en Apariencia, desliza Liquid Glass hacia un acabado tintado si prefieres máxima nitidez de texto ; en Siri, con el idioma en español, pulsa Probar Siri AI (beta) ; abre la app Contraseñas y utiliza su nueva función de refuerzo automático en un clic para actualizar accesos débiles o comprometidos ; y en los ajustes avanzados de Safari 27.3, activa Global Privacy Control (GPC) (viene apagado por defecto), junto con las pestañas verticales y el modo oscuro adaptativo si encajan con tu flujo de lectura .
+Concede Acceso Total al Disco a Terminal temporalmente: en Privacidad y seguridad → Acceso total al disco, añade Terminal.app para que el script de la siguiente sección pueda escribir preferencias protegidas sin fallos silenciosos de permisos .
+
+
+3. Aprovisionamiento automático: configura y replica tu Mac con un solo comando
+
+Para lograr una configuración verdaderamente automática, el enfoque más sólido es describir tu Mac como código en un repositorio Git privado . En lugar de recordar qué instalaste o qué interruptores cambiaste en los menús, un único comando instala paquetes, aplica tus preferencias del sistema, despliega tus archivos de configuración (dotfiles) y deja activas las rutinas de mantenimiento .
+
+http://googleusercontent.com/visual_element_1
+
+Elección del orquestador según tu nivel técnico
+
+En el ecosistema macOS actual conviven cuatro caminos principales para automatizar la máquina . La regla práctica es elegir la herramienta más sencilla capaz de mantener tu entorno sincronizado sin añadir burocracia . Si además gestionas múltiples versiones de lenguajes de desarrollo, conviene saber que mise también permite declarar y aplicar preferencias del sistema mediante mise bootstrap macos defaults apply desde un único mise.toml .
+
+Herramienta Qué automatiza mejor Curva de aprendizaje Ventajas y fricciones reales en macOS 26/27 Perfil ideal
+Brewfile + script Bash Apps, herramientas CLI y defaults write Baja Sin dependencias adicionales; exige actualizar los archivos cuando incorporas nuevas utilidades . Quien tiene un único Mac y busca máxima sencillez .
+chezmoi + Brewfile (Recomendada) Dotfiles con plantillas, secretos cifrados y scripts run_once_ / run_onchange_ Media-baja Arranque en una línea, integración con gestores de secretos (1Password, Bitwarden, etc.) y capacidad de relanzar scripts tras cada actualización de macOS leyendo sw_vers . Equilibrio óptimo para la gran mayoría de usuarios con 1 o 2 Mac .
+Ansible (playbook local) Aprovisionamiento idempotente completo en YAML Media Ejecutarlo diez veces produce el mismo estado sin duplicados, aunque adoptar apps GUI instaladas a mano requiere pasos fuera del módulo de cask . Perfiles técnicos habituados a YAML/DevOps .
+nix-darwin (+ Home Manager) Sistema entero declarativo, incluyendo Dock y Finder Alta Máxima reproducibilidad; sin embargo, muchas apps GUI siguen dependiendo de Homebrew y Background Task Management de macOS 26/27 ha llegado a bloquear demonios de Nix de forma silenciosa . Especialistas que exigen determinismo absoluto .
+
+Paso 1: Instalar Homebrew y declarar tu Brewfile
+
+Abre Terminal e instala las herramientas de línea de comandos de Xcode junto con Homebrew (ubicado de forma nativa en /opt/homebrew en Apple Silicon) :
+
+xcode-select --install
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+Crea después un archivo ~/Brewfile que actúe como inventario maestro de tu software. Si incorporas aplicaciones de la Mac App Store mediante mas-cli, ten en cuenta las limitaciones documentadas por el propio proyecto mas y reportadas en macOS 26/27: exige tener sesión iniciada en la app App Store, depende de que Spotlight indexe las carpetas de aplicaciones, necesita permisos sudo para instalar o actualizar, no permite comprar aplicaciones de pago nuevas ni gestionar apps de iOS/iPadOS, y varios desarrolladores han reportado fallos intermitentes de mas desde macOS 26 Tahoe .
+
+# ~/Brewfile — Núcleo automatizado, ligero y ARM64 para MacBook Air M5
+
+# --- Aprovisionamiento, actualización y diagnóstico del SSD ---
+brew "git"            # Control de versiones para tu repositorio de configuración
+brew "chezmoi"        # Gestión reproducible de dotfiles y scripts de arranque
+brew "mas"            # CLI para Mac App Store (requiere sesión iniciada en App Store)
+brew "topgrade"       # Actualizador unificado (Homebrew, casks, mas, herramientas CLI)
+brew "smartmontools"  # Lectura de salud NVMe del SSD mediante smartctl
+
+# --- Casks opcionales verificados (descomenta solo lo que necesites) ---
+# cask "orbstack"     # Contenedores Docker y máquinas Linux con ~60 % menos RAM que Docker Desktop
+# cask "hazel"        # Reglas profundas de carpetas + OCR + Revert (licencia de pago)
+# cask "dropzone"     # Rejilla interactiva de acciones rápidas (opcional)
+
+# --- Tus apps diarias de productividad (verifica el nombre exacto con: brew search <app>) ---
+# Añade aquí tus casks elegidos según la Sección 4 y 5 (p. ej. Raycast o Maccy, Rectangle o AeroSpace,
+# Espanso, Pearcleaner, Brave, Ollama o Arq) tras confirmar su token exacto en Homebrew.
+
+Ejecuta brew bundle --file=~/Brewfile para desplegar todo automáticamente . Cuando instales programas nuevos en el futuro, actualiza el inventario con brew bundle dump --force --file=~/Brewfile .
+
+Paso 2: Script automatizado de preferencias y seguridad para macOS 27
+
+Gran parte de los scripts defaults write publicados en años anteriores fallan silenciosamente en macOS 27 sin mostrar errores . El script siguiente incorpora los cambios confirmados para macOS 26 y 27: configura el cortafuegos con socketfilterfw (que viene desactivado en instalaciones limpias de macOS 27.2, mientras que el antiguo com.apple.alf.plist dejó de aplicarse desde macOS 15) , utiliza la nueva clave location-screenshot exigida en macOS 27 para mover las capturas fuera del Escritorio (escribiendo también location por compatibilidad con versiones previas) , habilita Touch ID para sudo mediante /etc/pam.d/sudo_local para que persista tras actualizaciones del sistema  y elimina los márgenes vacíos del mosaico nativo de ventanas .
+
+Medida de seguridad obligatoria antes de modificar PAM: abre primero una segunda ventana de Terminal y ejecuta sudo -s para mantener una consola root viva como respaldo mientras pruebas con sudo -k && sudo -v que aparece correctamente el aviso de Touch ID . Si trabajas con tmux, instalar pam-reattach (brew install pam-reattach) y añadir auth optional /opt/homebrew/lib/pam/pam_reattach.so ignore_ssh justo encima de pam_tid.so en /etc/pam.d/sudo_local permite usar Touch ID dentro de paneles locales de tmux sin bloquear sesiones SSH remotas .
+
+#!/usr/bin/env bash
+# setup-macos27.sh — Configuración eficiente y automatizada para MacBook Air M5 (macOS 27.x)
+set -euo pipefail
+
+# Cerrar Ajustes del Sistema para evitar sobrescritura de preferencias en memoria
+osascript -e 'tell application "System Settings" to quit' 2>/dev/null || true
+
+# Solicitar credenciales de administrador una sola vez
+sudo -v
+
+# 1. Nombre neutro del equipo en redes públicas (opcional: descomenta y personaliza)
+# sudo scutil --set ComputerName "Air-M5"
+# sudo scutil --set LocalHostName "Air-M5"
+
+# 2. Touch ID persistente para sudo (sobrevive a actualizaciones en macOS 14–27)
+if [ ! -f /etc/pam.d/sudo_local ]; then
+  sudo cp /etc/pam.d/sudo_local.template /etc/pam.d/sudo_local
+  sudo sed -i '' 's/^#auth/auth/' /etc/pam.d/sudo_local
+fi
+
+# 3. Cortafuegos de aplicaciones + Modo oculto (no bloquea SSH ni apps permitidas)
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setglobalstate on
+sudo /usr/libexec/ApplicationFirewall/socketfilterfw --setstealthmode on
+
+# 4. Finder eficiente y limpio
+defaults write NSGlobalDomain AppleShowAllExtensions -bool true
+defaults write com.apple.finder ShowPathbar -bool true
+defaults write com.apple.finder ShowStatusBar -bool true
+defaults write com.apple.finder FXPreferredViewStyle -string "clmv"         # Vista por columnas
+defaults write com.apple.finder FXDefaultSearchScope -string "SCcf"        # Buscar en carpeta actual
+defaults write com.apple.finder NewWindowTarget -string "PfHm"             # Abrir ventanas en Inicio
+defaults write com.apple.finder NewWindowTargetPath -string "file://${HOME}/"
+defaults write com.apple.finder QLEnableTextSelection -bool true           # Copiar texto en Vista Rápida
+defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool true
+defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
+
+# 5. Dock ágil y mosaico de ventanas sin márgenes desperdiciados
+defaults write com.apple.dock autohide -bool true
+defaults write com.apple.dock autohide-delay -float 0
+defaults write com.apple.dock show-recents -bool false
+defaults write com.apple.dock mru-spaces -bool false                       # No reordenar Spaces solo
+defaults write com.apple.WindowManager EnableTiledWindowMargins -bool false
+
+# 6. Teclado ágil y trackpad (toque para clic + arrastrar con tres dedos)
+defaults write NSGlobalDomain KeyRepeat -int 2
+defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
+defaults write com.apple.AppleMultitouchTrackpad DragLock -bool false
+defaults write com.apple.AppleMultitouchTrackpad Dragging -bool false
+defaults write com.apple.AppleMultitouchTrackpad TrackpadThreeFingerDrag -bool true
+
+# 7. Capturas de pantalla organizadas fuera del Escritorio (clave específica de macOS 27)
+mkdir -p "${HOME}/Pictures/Capturas"
+defaults write com.apple.screencapture location-screenshot -string "${HOME}/Pictures/Capturas"
+defaults write com.apple.screencapture location -string "${HOME}/Pictures/Capturas"
+defaults write com.apple.screencapture type -string "png"
+defaults write com.apple.screencapture disable-shadow -bool true
+
+# 8. Modo de bajo consumo automático solo con batería (opcional)
+# Descomenta si priorizas máxima autonomía en movilidad sobre potencia máxima en ráfaga:
+# sudo pmset -b lowpowermode 1
+
+# Reiniciar los servicios de interfaz afectados
+killall Dock Finder SystemUIServer WindowManager 2>/dev/null || true
+echo "Configuración base aplicada. Cierra sesión y vuelve a entrar para activar el arrastre con 3 dedos."
+
+Referencias técnicas del script: scutil , sudo_local , socketfilterfw , Finder y DesktopServices , Dock y EnableTiledWindowMargins , KeyRepeat y trackpad , location-screenshot en macOS 27  y pmset -b lowpowermode 1 . Al volver a iniciar sesión, confirma en Ajustes del Sistema → Accesibilidad → Control del puntero → Opciones del trackpad que los gestos de Mission Control y Exposé no entren en conflicto (asígnalos a cuatro dedos si hace falta) .
+
+Si das el paso a chezmoi, aloja tu Brewfile dentro de run_onchange_before_install-packages-darwin.sh.tmpl y este script en run_once_setup-macos27.sh.tmpl dentro de tu repositorio Git . En cualquier futura reinstalación, un único comando (sh -c "$(curl -fsLS get.chezmoi.io)" -- init --apply TU_USUARIO) reconstruirá automáticamente paquetes, dotfiles y preferencias .
+
+
+4. Productividad automatizada: nativo en macOS 27 frente a apps que sí merecen la pena
+
+Uno de los errores más frecuentes al estrenar Mac es instalar media docena de utilidades de pago heredadas de guías antiguas que duplican capacidades que macOS 26 Tahoe y macOS 27 Golden Gate ya ofrecen de serie . Cada herramienta residente consume memoria y solicita permisos de Accesibilidad o Monitorización de Entrada que pueden restablecerse tras una actualización mayor de macOS . La estrategia más limpia es exprimir primero la capa nativa y añadir software externo únicamente donde exista una limitación real.
+
+Categoría Opción nativa en macOS 27 (0 €, 0 apps extra) Limitación real de lo nativo Mejor alternativa si alcanzas el límite
+Lanzador y acciones rápidas Spotlight 27 (⌘+Espacio): ⌘1 Apps (sustituye al antiguo Launchpad), ⌘2 Archivos, ⌘3 Acciones y Atajos con Quick Keys, ⌘4 Portapapeles, ⇧⌘Espacio Siri AI sobre ventana activa . Sin tienda de extensiones de terceros ni comandos programables avanzados . Raycast (gratis con +2.000 extensiones, ventanas, snippets y 3 meses de portapapeles; Pro 10 $/mes o 96 $/año) o Alfred 5.8 (Powerpack pago único 34–59 £ según edición, sin cuenta) .
+Historial del portapapeles Spotlight ⌘+Espacio → ⌘4: retención ajustable de 30 min a 7 días en Ajustes → Spotlight . Sin elementos fijados (pins), sin pegado directo en un paso y sin pegado en texto plano inmediato . Maccy (gratis, open-source MIT, respeta ConcealedType de gestores de contraseñas) o el integrado en Raycast si ya lo usas .
+Gestión de ventanas Mosaico nativo (Fn+Ctrl+Flechas, Fn+Ctrl+F llenar, Fn+Ctrl+C centrar, Fn+Ctrl+R restaurar; añade ⇧ o ⌥⇧ para 2–3 ventanas) . Sin tercios ni sextos, sin atajos predeterminados para cuartos (personalizables en Ajustes) y depende de la tecla Globo/Fn de Apple . Rectangle (gratis, tercios/sextos), AeroSpace (gratis MIT, mosaico automático tipo i3 en TOML sin tocar SIP) o ChainYourMac (19,99 $, carril horizontal pensado para pantallas portátiles) .
+Organización automática de archivos Atajos con disparador de Carpeta + acción Usar modelo (IA local) . Menos cómodo si mantienes decenas de reglas anidadas, OCR complejo o limpieza de archivos huérfanos . Hazel 6 (42 $ pago único, motor de reglas maduro con OCR, Revert y App Sweep) o Tidy (9 $ pago único; según su desarrollador, ofrece renombrado local on-device sin reglas y vista previa dry-run) .
+Expansión de texto Sustituciones de texto de macOS (sincroniza por iCloud) . Falla en Word, Chrome y varios editores web; sin campos dinámicos ni fechas . Raycast Snippets (gratis dentro del lanzador) o Espanso (gratis, open-source en Rust, configurable en YAML y versionable con chezmoi) .
+Automatización y macros profundos Atajos de macOS 27 (disparadores de sistema, creación en lenguaje natural, CLI shortcuts run) . No controla interfaces de apps sin App Intents ni ofrece bucles complejos con estado arbitrario . Keyboard Maestro (36 $ licencia permanente para hasta 5 Mac; el motor de macros más completo si Atajos se queda corto) .
+
+Si buscas máxima productividad con mínima complejidad, existen dos configuraciones ganadoras: mantenerte en 100 % nativo (Spotlight 27 + Mosaico sin márgenes) o consolidar cuatro categorías en una sola app instalando únicamente Raycast en su plan gratuito, que reúne lanzador extensible, historial de portapapeles de 3 meses con exclusión de contraseñas, expansión de texto con marcadores dinámicos y gestión de ventanas por teclado bajo un único proceso ligero .
+
+Cinco automatizaciones nativas en Atajos de macOS 27
+
+Desde macOS 26 Tahoe los disparadores automáticos de Atajos llegaron finalmente al Mac , y macOS 27 Golden Gate los integra directamente dentro del editor de cada atajo (Editar → Automatización) añadiendo los disparadores de Captura de pantalla y Notificaciones . Además, la acción Usar modelo (Use Model) ofrece en macOS 27 cuatro opciones —En el dispositivo, Nube, Nube Pro y ChatGPT, más búsqueda web— para procesar texto o archivos en mitad de un flujo, e incluso permite generar borradores describiendo lo que necesitas con lenguaje natural .
+
+Prueba cada flujo inicialmente con Ejecutar tras confirmación y cámbialo a Ejecutar de inmediato en cuanto verifiques que actúa como esperas :
+
+Modo Escritorio automático (Disparador: Monitor externo conectado / desconectado): al enchufar tu dock o monitor Thunderbolt 4 , el atajo abre tu conjunto de aplicaciones de escritorio, desactiva el modo de bajo consumo si lo usas en movilidad y selecciona tu salida de audio habitual; al desconectar el monitor, cierra las apps pesadas para maximizar la batería .
+Clasificación de Descargas con IA privada (Disparador: Carpeta ~/Downloads): cuando aterriza un PDF nuevo , el atajo extrae su texto, consulta Usar modelo (En el dispositivo) —que corre localmente sin consumir los cupos diarios de los modelos en servidor de Apple — para identificar si se trata de una factura, un billete o un documento laboral, y lo archiva en su carpeta correspondiente . (Si gestionas volúmenes altos con OCR y renombrado avanzado, delega esta tarea en Hazel 6 o Tidy ).
+Captura de pantalla accionable (Disparador nuevo de macOS 27: Captura de pantalla): enruta automáticamente tus capturas por proyecto o combínalas con Inteligencia Visual de macOS 27 seleccionando un área de pantalla para extraer fechas de un programa o evento y añadirlas de golpe a Calendario .
+Escudo de reuniones y presentaciones (Disparador: Al abrir app — Zoom, FaceTime o Keynote): activa el modo No molestar, cierra Mail y Mensajes para impedir avisos comprometidos mientras compartes pantalla y ajusta el volumen .
+Puente entre Terminal y apps de Apple (shortcuts CLI): la herramienta oficial de línea de comandos admite tuberías Unix estándar (echo "texto" | shortcuts run "Mi Atajo" -i -), permitiendo que tus scripts o agentes locales ejecuten acciones nativas en Notas, Recordatorios o Mail sin fricción .
+
+Modos de Concentración que se activan solos
+
+Casi todos los Modos de Concentración fracasan por una única razón: dependen de que recuerdes pulsar un botón . No crees diez modos; configura dos perfiles personalizados además del modo Descanso, silenciando todo por defecto y dejando pasar solo llamadas repetidas, avisos urgentes y dos o tres personas o apps imprescindibles . Asigna a Trabajo un disparador combinado de horario laboral (p. ej., L–V de 9:00 a 18:00) y ubicación de oficina, y añade Filtros de concentración para que Mail muestre únicamente la cuenta profesional, Calendario oculte los calendarios personales y Safari abra automáticamente tu Grupo de Pestañas de trabajo . Asigna a Personal un disparador diario a las 18:00 y fines de semana que silencie las apps laborales y filtre Mail y Calendario al ámbito privado . Para bloques de foco profundo, activa el modo Reducir interrupciones (Apple Intelligence decide qué notificaciones merecen interrumpirte) y mantén activado Compartir entre dispositivos para silenciar el iPhone al unísono .
+
+
+5. Exprimir los 24 GB de RAM unificada y la IA local en el M5 sin degradar el sistema
+
+Contar con 24 GB de memoria unificada transforma lo que puede asumir un MacBook Air tanto en multitarea intensiva como en inteligencia artificial local. Conviene, no obstante, erradicar una práctica contraproducente: no instales utilidades para «limpiar RAM» . Como documenta Howard Oakley en Eclectic Light, la RAM «libre» en macOS no es deseable; el sistema ocupa intencionadamente toda la memoria disponible como caché de archivos para acelerar futuras aperturas y la cede en milisegundos cuando otra app la necesita . Los limpiadores artificiales simulan escasez de memoria para vaciar esa caché, lo que incluso en pruebas publicadas por desarrolladores de limpiadores como Nektony provoca un aumento notable del intercambio (swap) al SSD y ralentiza el equipo . El único indicador fiable está en Monitor de Actividad → Memoria → Presión de memoria: mientras el gráfico sea verde, el rendimiento es óptimo aunque veas 20 GB en uso; solo un gráfico amarillo o rojo persistente justifica cerrar apps o pestañas pesadas . Cuando necesites desinstalar programas eliminando sus restos en ~/Library, usa Pearcleaner (código abierto, 100 % Swift, con un monitor opcional de Papelera de ≤5 MB de RAM), teniendo en cuenta la advertencia reportada por usuarios de no borrar con él apps instaladas desde la Mac App Store para evitar que reaparezcan como actualizaciones pendientes fantasma .
+
+Presupuesto de 24 GB para IA local: por qué el M5 marca un antes y un después
+
+En generaciones previas de Apple Silicon, analizar documentos extensos con modelos locales resultaba lento por la espera inicial hasta el primer token (prefill o TTFT) . El chip M5 ataca de lleno ese cuello de botella: según las mediciones publicadas por Apple, los aceleradores neuronales integrados en cada núcleo de GPU multiplican hasta por ~4× la velocidad de procesamiento de prompts frente al M4 . La fase de generación palabra por palabra (decode), en cambio, sigue gobernada por el ancho de banda de memoria (153 GB/s frente a 120 GB/s en M4), lo que se traduce en un avance más contenido de alrededor del 19–27 % (~16 tokens/s frente a ~13 tokens/s en modelos densos de 14B, según estimaciones comparativas del sector) .
+
+http://googleusercontent.com/visual_element_2
+
+En un MacBook Air M5 de 24 GB, la categoría reina de 2026 son los modelos Mixture-of-Experts (MoE) de 26B a 35B parámetros en formato MLX (4-bit) —como Gemma 4 26B-A4B o Qwen3-30B-A3B—, junto a modelos densos de 8B a 14B . Los MoE ofrecen la capacidad de un modelo grande pero solo leen ~2,2–3,0 GB de pesos activos por token; aplicando el cálculo práctico de ancho de banda compartido por la comunidad de IA local (153 GB/s divididos entre 2,2–3,0 GB, multiplicado por un 70–85 % de eficiencia real), se obtienen estimaciones de 36 a 59 tokens/s sin ahogar el sistema . Desde la versión 0.19 (marzo de 2026), Ollama funciona de forma nativa sobre el framework MLX de Apple y aprovecha los aceleradores neuronales de la GPU del M5; en las pruebas publicadas en el blog oficial de Ollama (con el modelo Qwen3.5-35B-A3B en NVFP4/int4, una variante que exige más de 32 GB de RAM), el salto sobre MLX prácticamente duplicó la generación y elevó el prefill por encima de 1.800 tokens/s frente a su motor anterior .
+
+Para exprimir Ollama o mlx-lm en tus 24 GB sin sufrir caídas de velocidad ni sobrecalentamiento, presta atención a dos detalles clave. Primero, el motor de inferencia depende de la etiqueta del modelo y no solo de actualizar Ollama: las etiquetas -mlx o -nvfp4 corren sobre MLX acelerado en el M5, mientras que los antiguos archivos GGUF (q4_K_M) siguen ejecutándose en llama.cpp; comprueba además con ollama ps que la columna PROCESSOR marque 100 % GPU . Segundo, cuantiza la caché KV y limita la permanencia en memoria para que los contextos de 16K–32K tokens no empujen el consumo más allá del 60 % de la RAM y disparen el swap . Evita modificar el ajuste no documentado sudo sysctl iogpu.wired_limit_mb salvo que un modelo roce el límite GPU predeterminado (~65–78 % de la RAM); si alguna vez lo elevas para una prueba puntual, reserva siempre al menos 4–6 GB para macOS y restablécelo a 0 (o reinicia) al terminar . Ten presente también que los bucles agénticos sostenidos durante varios minutos alcanzarán antes el techo térmico en un Air sin ventiladores que en un MacBook Pro .
+
+# Optimización recomendada de Ollama en 24 GB (ejecutar y reiniciar la app Ollama)
+launchctl setenv OLLAMA_FLASH_ATTENTION "1"
+launchctl setenv OLLAMA_KV_CACHE_TYPE "q8_0"
+launchctl setenv OLLAMA_KEEP_ALIVE "5m"
+launchctl setenv OLLAMA_MAX_LOADED_MODELS "1"
+
+Nota: los valores fijados con launchctl setenv se pierden tras reiniciar a menos que se declaren en un LaunchAgent (~/Library/LaunchAgents/ollama_env.plist); si deseas guardar los modelos en un SSD externo, utiliza el selector integrado en los ajustes de la app Ollama (incorporado en v0.9.5) .
+
+
+6. Eficiencia térmica, batería y control inteligente de los 512 GB de SSD
+
+En un portátil sin ventiladores, mantener la autonomía por encima de una jornada completa y evitar que el chasis se temple depende de tres factores cotidianos: el navegador y el motor de contenedores elegidos, la higiene de procesos en segundo plano y el control del espacio libre en los 512 GB.
+
+Navegadores, contenedores y auditoría de procesos ocultos
+
+En 2026 conviene matizar la vieja afirmación de que Chrome arruina siempre la batería del Mac. Gracias a los modos de ahorro de memoria y energía de Chrome, un experimento independiente de 36 horas de Birchtree citado por TechRepublic sobre un MacBook Pro M2 Pro (al 30 % de brillo en uso mixto) registró un drenaje ligeramente menor en Chrome (17,33 % por bloque de 3 horas) que en Safari (18,67 %) . No obstante, Safari 27.3 mantiene la integración más limpia con la decodificación hardware de vídeo, menor generación de calor con decenas de pestañas abiertas, soporte nativo para Apple Pay/Handoff y las novedades de pestañas verticales, modo oscuro adaptativo y Global Privacy Control . Si dependes de extensiones de Chrome o de Google Workspace, las pruebas independientes de 2026 recogidas por SupaSidebar muestran que Brave —gracias a su bloqueo nativo de anuncios y rastreadores a nivel de red— recorta cerca de un 31 % la memoria con 20 pestañas mixtas (1,8 GB frente a ~2,6 GB en Chrome) y prolonga notablemente la batería en webs saturadas de publicidad . Una práctica muy extendida entre usuarios avanzados de Mac es usar Safari para navegación diaria y movilidad máxima, dejando Brave o Chrome exclusivamente para apps corporativas o herramientas de desarrollo .
+
+Para perfiles técnicos que trabajan con contenedores, el mayor ahorro energético y de memoria se consigue reemplazando Docker Desktop por OrbStack (gratuito para uso personal no comercial; 8 $/usuario/mes en facturación anual para cualquier uso comercial, incluidos autónomos) . Mientras Docker Desktop reserva bloques estáticos de memoria para su máquina virtual y mantiene carga en reposo, OrbStack emplea memoria dinámica en servicios nativos Swift/Go/Rust/C, arranca en ~2 segundos, acelera imágenes x86 con Rosetta frente a QEMU y devuelve la RAM a macOS en cuanto detienes los contenedores .
+
+http://googleusercontent.com/visual_element_3
+
+Aunque esas pruebas comparativas de contenedores se midieron sobre un MacBook Pro M1 Max (no existe aún una comparativa independiente equivalente sobre el Air M5), el principio arquitectónico —pasar de 8–12 % a 1–3 % de CPU en reposo y de 22 % a 6 % de batería en 8 horas— tiene un efecto aún más valioso en el chasis sin ventiladores del Air M5 . Como higiene complementaria, revisa trimestralmente Ajustes del Sistema → General → Ítems de inicio y extensiones y audita todos los agentes en segundo plano (incluidos los que no aparecen en la interfaz gráfica) con la herramienta oficial de Background Task Management :
+
+sudo sfltool dumpbtm > ~/Desktop/auditoria-segundo-plano.txt
+
+Estrategia para vivir holgado en 512 GB de SSD (sin obsesiones con el desgaste)
+
+Con 512 GB de almacenamiento interno, conviene conservar siempre un colchón del 15 % al 25 % libre (~80–125 GB) para actualizaciones grandes del sistema (el paquete completo de macOS 27.3 ronda los 18 GB) , nivelación de desgaste del SSD y espacio temporal de APFS . Aplica estas tres prácticas:
+
+iCloud Drive híbrido con anclaje selectivo: activa Optimizar almacenamiento del Mac en Ajustes → Cuenta Apple → iCloud → iCloud Drive y pulsa clic derecho → «Mantener descargado» exclusivamente sobre tus carpetas de proyectos en curso . Así garantizas acceso sin internet a lo que importa hoy sin llenar el SSD con archivos antiguos . Para liberar espacio local de una carpeta terminada, usa Eliminar descarga (nunca Eliminar, porque eso borra el archivo de iCloud y del resto de tus dispositivos) .
+Descarga selectiva a un SSD externo APFS para grandes bibliotecas: si acumulas grandes bibliotecas de Fotos, Logic Pro, juegos, contenedores o modelos LLM, formatea un SSD externo como APFS (Mapa de particiones GUID) —USB 3.2 Gen 2 de 10 Gb/s (1 GB/s) basta para bibliotecas generales, o Thunderbolt 4 / USB4 de 40 Gb/s para vídeo y modelos grandes— y no lo compartas nunca con Time Machine . Activa App Store → Ajustes → «Descargar e instalar apps grandes en un disco independiente» (apps >1 GB), y redirige a esa unidad HF_HUB_CACHE (en `/.zshrc), la carpeta de modelos de Ollama/LM Studio y Derived Data` de Xcode .
+Recuperación segura de «Datos del sistema» y lectura honesta del SSD: cuando «Datos del sistema» crece hasta 50–100 GB, suele deberse a instantáneas locales de Time Machine retenidas en APFS como espacio purgable . Puedes comprobarlas y adelgazarlas sin riesgo mediante tmutil :
+
+tmutil listlocalsnapshots /
+sudo tmutil thinlocalsnapshots / 20000000000 4
+
+Respecto a la preocupación por la vida útil del SSD, mantén la calma con datos reales: Apple no publica cifras oficiales de TBW (Terabytes Written) para sus unidades internas, el contador Data Units Written de smartctl -a /dev/disk0 contabiliza escrituras del host y no el desgaste físico real de las celdas tras compresión y nivelación, y Percentage Used es una estimación gruesa que según la especificación NVMe no indica fallo inminente incluso al alcanzar el 100 % . Si ejecutas smartctl -a /dev/disk0 una vez cada seis meses, fíjate solo en las señales auténticas de alerta: cualquier valor distinto de cero en Media and Data Integrity Errors, el bit de Critical Warning o una caída en Available Spare .
+
+
+7. Mantenimiento desatendido y copias de seguridad 3-2-1 automáticas
+
+Un entorno verdaderamente automático no termina el primer día: se actualiza en segundo plano y protege tus datos ante robo, avería o borrado accidental sin que tengas que acordarte.
+
+Actualizaciones automáticas de todo tu software
+
+Dispones de dos estrategias igual de fiables para mantener al día Homebrew, tus aplicaciones GUI y tus utilidades CLI:
+
+Ruta 1 — Piloto automático total en segundo plano (domt4/autoupdate): ideal si quieres desentenderte por completo. Dado que Homebrew exige confianza explícita para comandos de repositorios externos (brew trust) , habilita la actualización cada 24 horas solo cuando el portátil esté enchufado (--ac-only) con limpieza automática de cachés . Paso imprescindible: añade ~/Library/Application Support/com.github.domt4.homebrew-autoupdate/brew_autoupdate (además de Terminal.app y ruby) en Ajustes del Sistema → Privacidad y seguridad → Gestión de apps para que las aplicaciones actualizadas permanezcan fijadas en el Dock .
+
+brew tap domt4/autoupdate
+brew trust --command domt4/autoupdate/autoupdate
+brew install pinentry-mac
+brew autoupdate start 86400 --upgrade --cleanup --ac-only --sudo
+
+Ruta 2 — Control en un solo comando semanal (topgrade): si prefieres decidir cuándo actualizar tus apps abiertas, topgrade (con soporte verificado para macOS Tahoe y Golden Gate en Apple Silicon) actualiza de una sola vez Homebrew, casks, Mac App Store (mas), herramientas de desarrollo y ofrece parches del sistema . Quienes prefieran interfaz gráfica con soporte añadido para apps Sparkle, Electron y lanzamientos de GitHub pueden valorar utilidades de pago único como Updatest (cuya oferta de lanzamiento de 9,99 $ para 3 Mac concluyó el 31 de enero de 2026; conviene revisar su tarifa vigente) .
+
+Guarda esta configuración en ~/.config/topgrade.toml :
+
+[misc]
+cleanup = true
+
+[brew]
+greedy_cask = true
+autoremove = true
+
+Copias de seguridad 3-2-1: iCloud Drive NO es una copia de seguridad
+
+Ninguna configuración productiva está completa sin protección ante pérdidas de datos, y el error más costoso consiste en confundir sincronización con respaldo: iCloud Drive sincroniza archivos, no hace copias de seguridad independientes . Si un archivo se borra o corrompe en el Mac, el cambio se replica en el resto de tus dispositivos y solo se conserva durante 30 días en «Eliminados recientemente» . La estrategia 3-2-1 (3 copias de tus datos, en 2 medios distintos, con al menos 1 fuera de tu domicilio)  se automatiza en dos pasos:
+
+Copia local automática con Time Machine cifrado: conecta un disco externo dedicado o un NAS en red mediante SMB. Ten muy presente que macOS 27 Golden Gate eliminó definitivamente el protocolo AFP, por lo que las antiguas AirPort Time Capsule ya no son compatibles con Time Machine .
+Copia externa cifrada en la nube: para un MacBook Air de 512 GB cuyo volumen real de datos personales respaldados suele situarse entre 350 GB y 500 GB, la comparación de costes en 2026 favorece soluciones flexibles frente a tarifas ilimitadas pensadas para muchos terabytes:
+
+Solución en la nube (2026) Modelo de precio Coste estimado para 350–500 GB Puntos fuertes y limitaciones clave
+Arq 7 + Backblaze B2 (Menor coste a largo plazo) Licencia única Arq 7 59,99 $ (vigente desde sept. 2026) + B2 6,95 $/TB/mes ~2,43–3,48 $/mes (29–42 $/año) tras comprar la app (0,35–0,50 TB × 6,95 $ × 12); descarga de restauración 0,01 $/GB (5 $ por 500 GB) Cifrado con clave propia, copias horarias y retención sin purga a los 30 días en discos externos; no respalda carpetas solo-nube de Dropbox/iCloud si no están descargadas localmente .
+Arq Backup Premium (Mejor todo-en-uno económico) 59,99 $/año (incluye 1 TB de nube y hasta 5 ordenadores, según Wirecutter) 59,99 $/año todo incluido (cubre los 512 GB internos con margen para histórico) Sin configurar buckets externos, cifrado integrado y capacidad suficiente para el SSD interno completo .
+Backblaze Personal (Mejor si añades discos externos de varios TB) 99 $/año ilimitado para 1 Mac 99 $/año tarifa plana sin coste adicional al restaurar Configuración mínima («instalar y olvidar»); ten en cuenta que por defecto purga los discos externos desconectados durante más de 30 días .
+
+Si tu flujo de trabajo cabe principalmente en los 512 GB internos, Arq Backup Premium (59,99 $/año) o Arq 7 + Backblaze B2 (~29–42 $/año a partir del segundo año) resultan sustancialmente más económicos que Backblaze Personal y ofrecen control total de retención y cifrado . Si más adelante sumas discos externos de varios terabytes con vídeo o fotografía, Backblaze Personal se vuelve la alternativa más rentable .
+
+
+Hoja de ruta de puesta en marcha en cinco pasos
+
+Ejecuta esta secuencia una sola vez para dejar tu MacBook Air M5 optimizado, seguro y replicable:
+
+Base del sistema y seguridad: actualiza a macOS 27.3 Golden Gate , activa FileVault guardando la clave de recuperación , confirma las Mejoras de seguridad en segundo plano , fija el límite nativo de batería al 80 % desactivando Carga optimizada , activa Siri AI en español  y habilita Global Privacy Control en Safari 27.3 .
+Despliegue reproducible: concede Acceso Total al Disco a Terminal , instala Homebrew y chezmoi, ejecuta brew bundle con tu Brewfile limpio de apps ARM64 y aplica setup-macos27.sh manteniendo abierta una ventana auxiliar con sudo -s mientras verificas Touch ID en sudo_local .
+Productividad e IA local: decide entre mantenerte en Spotlight 27 + Mosaico nativo o consolidar utilidades en Raycast , configura tus dos Modos de Concentración con disparadores y filtros (Trabajo y Personal)  y, si ejecutas LLMs locales, fija las variables de entorno de Ollama (OLLAMA_FLASH_ATTENTION=1, OLLAMA_KV_CACHE_TYPE=q8_0) eligiendo modelos cuantizados con etiquetas -mlx .
+Automatismos diarios y control de los 512 GB: crea en Atajos de macOS 27 tus automatizaciones de monitor externo, limpieza de ~/Downloads con modelo local y modo reunión , activa Optimizar almacenamiento del Mac en iCloud Drive y marca «Mantener descargado» en tus carpetas activas .
+Mantenimiento autónomo y respaldo 3-2-1: configura domt4/autoupdate (con permiso en Gestión de apps) o topgrade.toml , enlaza tu disco local o NAS SMB a Time Machine cifrado , activa tu copia externa automática en Arq o Backblaze  y guarda Brewfile, setup-macos27.sh y tu repositorio de chezmoi en Git privado . Desde ese momento, tu MacBook Air M5 funcionará ágil, silencioso, seguro y prácticamente en piloto automático.
+
+
+you asked
+
+message time: 2026-12-17 00:08:47
+
+Que pronto vamos a
+
+
+gemini response
+
+Parece que tu mensaje ha quedado incompleto. Por favor, envíame la consulta completa —ya sea sobre la configuración de tu MacBook Air M5 o sobre otro tema— para que pueda preparar un plan de investigación.
+
+
+you asked
+
+message time: 2026-12-17 09:23:51
+
+Como automatizar al máximo darle esa configuración
+
+
+gemini response
+
+Este es mi plan para abordar el tema. Dime si quieres que haga algún cambio.
+http://googleusercontent.com/deep_research_confirmation_content/0
+
+
+you asked
+
+message time: 2026-12-17 09:31:18
+
+PuedEs darme comandos para darle al pc para que haga lo que recomiendas en el informe anterior
+
+
+gemini response
+
+Este es el plan que he confeccionado. Dime si necesitas que haga algún cambio antes de que empiece con la investigación.
+http://googleusercontent.com/deep_research_confirmation_content/0
+
+
+you asked
+
+message time: 2026-12-17 09:32:28
+
+Empezar la investigación
+
+
+gemini response
+
+I've completed your research. Feel free to ask me follow-up questions or request changes.
+
+Comandos Automatización MacBook Air M5
+
+Manual ejecutable de aprovisionamiento, endurecimiento y automatización para MacBook Air M5 en macOS 27.3 Golden Gate
+
+Esta guía convierte en comandos concretos y scripts ejecutables de zsh todo el ciclo de puesta en marcha de un MacBook Air con chip Apple M5 (CPU de 10 núcleos, GPU de 10 núcleos en la configuración de 24 GB de memoria unificada con 153 GB/s de ancho de banda y SSD interno de 512 GB, con lecturas secuenciales medidas en análisis de medios especializados como TechRadar y Notebookcheck en torno a 6,5–6,7 GB/s) ejecutando macOS 27.3 Golden Gate (compilación 26C62, publicada el 14 de diciembre de 2026) en España . Cada fase está diseñada de forma modular e idempotente para ejecutarse en bloque o de manera selectiva, integrando adaptaciones específicas para cambios introducidos en macOS 26 y 27.3: la sustitución silenciosa de la clave de capturas de pantalla (location-screenshot en lugar de location, documentada en pruebas de desarrolladores y comunidad) , el riesgo detectado desde macOS 26 Tahoe de que fdesetup enable no imprima la clave de recuperación de FileVault si se omite -outputplist , la incidencia activa de diciembre de 2026 en la fórmula de Homebrew de Ollama que aconseja instalar el cask ollama-app , la retirada definitiva de AFP para Time Machine en red , los avisos y controles de Acceso Total al Disco reforzados en 27.3  y las particularidades regulatorias de la Unión Europea (Siri AI disponible en español en macOS, pero Duplicación del iPhone bloqueada por la DMA) .
+
+Antes de ejecutar cualquier bloque, aplica tres reglas operativas esenciales en Apple Silicon. Primero, concede Acceso Total al Disco a Terminal en cuanto abras la consola si deseas que los ajustes sobre contenedores protegidos (Safari, Time Machine o tmutil) se ejecuten sin bloqueos de TCC . Segundo, no ejecutes ningún formateo (diskutil eraseDisk) sin verificar antes con diskutil list external que el disco objetivo es realmente una unidad extraíble y no el SSD interno /dev/disk0 . Tercero, en España el MacBook Air M5 se vende sin adaptador de corriente en la caja (solo incluye el cable USB-C a MagSafe 3 de 2 m), por lo que conviene conectarlo a una fuente USB-PD de al menos 30 W en el modelo de 13 pulgadas o 35 W en el de 15 pulgadas —o de 70 W o superior para carga rápida— antes de descargar modelos de IA o realizar copias iniciales .
+
+Para mantener trazabilidad de los scripts y registros, prepara primero un directorio local dedicado desde Terminal. En paralelo, conviene tener presente la frontera arquitectónica de macOS 27.3: las seis fases principales se ejecutan de forma reproducible desde consola, mientras que seis puertas protegidas por el Secure Enclave, el subsistema TCC y el firmware de batería exigen intervención gráfica obligatoria en la Fase 9 .
+
+mkdir -p "$HOME/mac-setup" "$HOME/.local/bin" "$HOME/.local/log"
+cd "$HOME/mac-setup"
+
+http://googleusercontent.com/visual_element_0
+
+
+Fase 1: Diagnóstico inicial, identidad de red, Xcode CLT y seguridad base
+
+La puesta a punto comienza asegurando cuatro pilares: privacidad del nombre del equipo en redes Wi-Fi públicas y AirDrop , instalación no interactiva de las Herramientas de Línea de Comandos de Xcode sin depender de diálogos gráficos , verificación y activación cifrada de FileVault con captura garantizada de la clave de recuperación personal  y auditoría preventiva de binarios exclusivos de Intel antes de que Rosetta 2 pase a estar restringido a ciertos juegos antiguos en macOS 28 .
+
+Dos limitaciones específicas de macOS sobre Apple Silicon condicionan el diseño del script. Por un lado, aunque softwareupdate permite consultar y descargar paquetes desde consola, instalar actualizaciones de macOS en Apple Silicon exige la autenticación interactiva de un usuario Propietario de Volumen (Volume Owner), de modo que ningún script desatendido puede aplicar un salto de compilación del sistema operativo sin tu contraseña . Por otro lado, desde macOS 26 Tahoe se ha documentado que sudo fdesetup enable puede activar FileVault sin imprimir en pantalla la Clave de Recuperación Personal (PRK), dejándote sin respaldo de emergencia si olvidas tu contraseña; en Apple Silicon, perder contraseña y clave de recuperación equivale a la pérdida criptográfica irreversible de los datos . Para evitarlo, el script invoca fdesetup enable -outputplist sobre un archivo temporal con permisos 600 protegido mediante trap de limpieza inmediata, extrae el campo RecoveryKey con PlistBuddy y lo elimina en cuanto confirmas que lo has custodiado fuera del Mac . Además, como varias claves directas de com.apple.SoftwareUpdate quedaron obsoletas en macOS 26/27 y Apple trasladó las Mejoras de seguridad en segundo plano al panel de Privacidad y seguridad, el script inspecciona el catálogo real y deja la comprobación final de interruptores para la Fase 9 .
+
+Guarda y ejecuta el primer script (~/mac-setup/01-base-security.zsh):
+
+cat <<'EOF' > "$HOME/mac-setup/01-base-security.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+# === Parámetros configurables ===
+MAC_COMPUTER_NAME="AirM5-Workstation"
+MAC_LOCAL_HOSTNAME="airm5-workstation"
+
+PLACEHOLDER="/tmp/.com.apple.dt.CommandLineTools.installondemand.in-progress"
+TMP_PLIST=""
+cleanup() {
+  rm -f "$PLACEHOLDER"
+  [[ -n "$TMP_PLIST" ]] && rm -f "$TMP_PLIST"
+}
+trap cleanup EXIT
+
+echo "=== [1/6] Información de hardware y compilación macOS ==="
+sw_vers
+sysctl -n machdep.cpu.brand_string
+echo "RAM física (bytes): $(sysctl -n hw.memsize)"
+
+echo "\n=== [2/6] Configurando nombre neutral de equipo (privacidad Wi-Fi/AirDrop) ==="
+sudo scutil --set ComputerName "$MAC_COMPUTER_NAME"
+sudo scutil --set HostName "$MAC_LOCAL_HOSTNAME"
+sudo scutil --set LocalHostName "$MAC_LOCAL_HOSTNAME"
+dscacheutil -flushcache
+
+echo "\n=== [3/6] Instalando Xcode Command Line Tools de forma no interactiva ==="
+if ! xcode-select -p >/dev/null 2>&1; then
+  touch "$PLACEHOLDER"
+  CLT_LABEL=$(softwareupdate -l 2>/dev/null \
+    | grep -E '\*.*Command Line Tools' \
+    | tail -n 1 \
+    | sed -E 's/^[^C]*(Command Line Tools.*)/\1/' \
+    | tr -d '\n' || true)
+  if [[ -n "$CLT_LABEL" ]]; then
+    echo "Instalando paquete detectado: $CLT_LABEL"
+    sudo softwareupdate -i "$CLT_LABEL" --verbose
+  else
+    echo "No apareció en softwareupdate -l; abriendo diálogo nativo xcode-select..."
+    xcode-select --install || true
+  fi
+  rm -f "$PLACEHOLDER"
+else
+  echo "Xcode CLT ya instalado en: $(xcode-select -p)"
+fi
+
+echo "\n=== [4/6] Comprobando actualizaciones de macOS y pilares de seguridad ==="
+echo "Leyendo estado actual de /Library/Preferences/com.apple.SoftwareUpdate:"
+defaults read /Library/Preferences/com.apple.SoftwareUpdate 2>/dev/null \
+  | grep -E 'AutomaticCheckEnabled|AutomaticDownload|CriticalUpdateInstall|ConfigDataInstall|SplatEnabled|LastSuccessful' || true
+echo "Escaneando catálogo de Apple (solo consulta; instalar OS exige Propietario de Volumen):"
+softwareupdate --list || true
+
+echo "\n=== [5/6] Verificando y activando FileVault (cifrado hardware XTS-AES-256) ==="
+FV_STATUS=$(fdesetup status || true)
+echo "$FV_STATUS"
+if [[ "$FV_STATUS" == *"FileVault is Off."* ]]; then
+  echo "Activando FileVault con exportación segura de clave personal (-outputplist)..."
+  TMP_PLIST="/tmp/filevault-prk-$.plist"
+  umask 077
+  sudo fdesetup enable -outputplist > "$TMP_PLIST"
+  PRK=$(/usr/libexec/PlistBuddy -c "Print :RecoveryKey" "$TMP_PLIST" 2>/dev/null || true)
+  echo "=================================================================="
+  echo "CLAVE DE RECUPERACION PERSONAL FILEVAULT (COPIAR AHORA MISMO):"
+  echo "  $PRK"
+  echo "=================================================================="
+  echo "Guárdala en tu gestor de contraseñas (Contraseñas, 1Password, Bitwarden) o papel seguro."
+  read -r "_?Pulsa Intro SOLO cuando la hayas guardado de forma segura para borrar el temporal..."
+  rm -f "$TMP_PLIST"
+  TMP_PLIST=""
+else
+  echo "FileVault ya está activo. Usuarios criptográficos registrados:"
+  diskutil apfs listcryptoUsers / | grep -E 'Type:|User:' || true
+fi
+
+echo "\n=== [6/6] Auditoría preventiva de aplicaciones Intel (fin general de Rosetta 2 en macOS 28) ==="
+INTEL_APPS=$(system_profiler SPApplicationsDataType 2>/dev/null | grep -B 6 -A 2 "Kind: Intel" || true)
+if [[ -n "$INTEL_APPS" ]]; then
+  echo "ATENCION - Aplicaciones Intel detectadas (conviene sustituirlas antes de macOS 28):"
+  echo "$INTEL_APPS"
+else
+  echo "Excelente: no se detectaron aplicaciones exclusivas de Intel."
+fi
+
+echo "\nFase 1 completada. Si necesitas Rosetta 2 temporalmente para un driver legado, ejecuta:"
+echo "  /usr/sbin/softwareupdate --install-rosetta --agree-to-license"
+EOF
+chmod +x "$HOME/mac-setup/01-base-security.zsh"
+"$HOME/mac-setup/01-base-security.zsh"
+
+
+Fase 2: Aprovisionamiento reproducible con Homebrew 7.0, Brewfile y chezmoi
+
+Para eliminar la deriva de configuración y reconstruir el equipo en minutos sin arrastrar residuos de instalaciones antiguas, el estándar más equilibrado en un portátil personal es Homebrew 7.0+ (compatible únicamente con Apple Silicon en macOS 15 o superior desde septiembre de 2026, instalado en /opt/homebrew) combinado con un Brewfile declarativo orquestado desde chezmoi . A diferencia de GNU Stow, chezmoi escribe archivos reales en lugar de enlaces simbólicos frágiles, soporta plantillas Go por máquina, cifra secretos con age y dispara scripts run_onchange_ solo cuando cambia la huella sha256sum del Brewfile o al detectar una nueva versión de macOS .
+
+La selección de paquetes del Brewfile incorpora tres decisiones verificadas a diciembre de 2026. Primera, instala cask "ollama-app" en vez de la fórmula ollama, debido a la incidencia abierta #329058 en Homebrew (actualizada en diciembre de 2026) por la cual las compilaciones 0.40.19_1 y 0.40.21 de la fórmula fallaban al cargar modelos qwen3.5 y gpt-oss en Apple Silicon, mientras que el cask oficial distribuye la aplicación directa de Ollama con motor MLX . Segunda, mantiene mas instalado pero sus líneas de descarga comentadas, ya que mas-cli arrastra problemas conocidos desde macOS 26 Tahoe (dependencia estricta del índice Spotlight mds, privilegios sudo obligatorios para instalar o actualizar, imposibilidad de comprar apps de pago o gestionar apps iOS y bloqueos puntuales frente a la API de App Store) . Tercera, prioriza herramientas nativas y ligeras: orbstack frente a Docker Desktop, pearcleaner (desinstalador en Swift sin falsos limpiadores de RAM), maccy (portapapeles MIT que respeta marcadores ocultos de gestores de contraseñas), espanso (expansor en Rust con plantillas YAML), raycast, brave-browser como navegador secundario con bloqueo nativo y rectangle (con nikitabobko/tap/aerospace comentado por si prefieres mosaico tipo i3 sin desactivar SIP) .
+
+cat <<'EOF' > "$HOME/mac-setup/02-bootstrap-brew-chezmoi.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+echo "=== [1/4] Instalando Homebrew (Apple Silicon /opt/homebrew) ==="
+if ! command -v brew >/dev/null 2>&1; then
+  NONINTERACTIVE=1 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+fi
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+brew analytics off
+
+# Garantizar entorno de Homebrew en ~/.zprofile de forma idempotente
+if ! grep -q '/opt/homebrew/bin/brew shellenv' "$HOME/.zprofile" 2>/dev/null; then
+  echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> "$HOME/.zprofile"
+fi
+
+echo "\n=== [2/4] Instalando chezmoi y generando repositorio fuente local ==="
+brew install git chezmoi
+chezmoi init
+
+CHEZMOI_SRC="$(chezmoi source-path)"
+mkdir -p "$CHEZMOI_SRC"
+
+cat <<'BREWFILE' > "$CHEZMOI_SRC/Brewfile"
+# ==============================================================================
+# Brewfile maestro - MacBook Air M5 (24 GB RAM / 512 GB SSD / macOS 27.3)
+# ==============================================================================
+
+# --- Taps opcionales ---
+tap "domt4/autoupdate"
+# tap "nikitabobko/tap"   # Descomentar si prefieres AeroSpace en lugar de Rectangle
+
+# --- Utilidades CLI esenciales ---
+brew "git"
+brew "chezmoi"
+brew "smartmontools"      # Telemetría NVMe del SSD de 512 GB
+brew "dockutil"           # Gestión declarativa del Dock
+brew "pam-reattach"       # Touch ID para sudo dentro de tmux / terminales no-Aqua
+brew "topgrade"           # Actualizador unificado bajo demanda
+brew "pinentry-mac"       # Diálogo gráfico seguro para sudo en brew autoupdate
+brew "utiluti"            # Inspección y ajuste de apps por defecto
+brew "mas"                # Mac App Store CLI (uso selectivo por límites en macOS 26/27)
+
+# --- IA local y contenedores eficientes ---
+cask "ollama-app"         # Usar Cask (no fórmula) por compatibilidad MLX en Apple Silicon
+cask "orbstack"           # Contenedores Docker y máquinas Linux con RAM dinámica
+
+# --- Productividad, navegador secundario e higiene del sistema ---
+cask "raycast"            # Lanzador extensible, snippets y portapapeles (3 meses gratis)
+cask "rectangle"          # Encaje rápido de ventanas (gratuito, open source)
+# cask "nikitabobko/tap/aerospace"  # Mosaico automático tipo i3 sin desactivar SIP
+cask "maccy"              # Historial de portapapeles local MIT (respeta contraseñas ocultas)
+cask "espanso"            # Expansor de texto en Rust con plantillas YAML
+cask "pearcleaner"        # Desinstalador nativo Swift que elimina residuos sin "limpiar RAM"
+cask "brave-browser"      # Navegador secundario Chromium con Shields (ahorra RAM frente a Chrome)
+
+# --- Opcionales de pago (descomentar si dispones de licencia) ---
+# cask "hazel"            # Organización desatendida de carpetas con reglas y OCR
+# cask "arq"              # Copias cifradas 3-2-1 a Backblaze B2 / S3 / NAS (incluye CLI arqc)
+
+# --- Mac App Store (requiere sesión iniciada en App Store; opcional) ---
+# mas "Xcode", id: 497799835
+BREWFILE
+
+# Evitar que chezmoi copie el Brewfile o README directamente a $HOME
+cat <<'IGNORE' > "$CHEZMOI_SRC/.chezmoiignore"
+Brewfile
+Brewfile.lock.json
+README.md
+IGNORE
+
+echo "\n=== [3/4] Creando scripts chezmoi run_onchange (Brewfile + cambio de versión macOS) ==="
+cat <<'TMPL' > "$CHEZMOI_SRC/run_onchange_after_10-brew-bundle.sh.tmpl"
+{{- if eq .chezmoi.os "darwin" -}}
+#!/usr/bin/env zsh
+# Brewfile sha256: {{ include "Brewfile" | sha256sum }}
+set -euo pipefail
+eval "$(/opt/homebrew/bin/brew shellenv)"
+echo "[chezmoi] Sincronizando paquetes declarados en Brewfile..."
+brew bundle --file="{{ .chezmoi.sourceDir }}/Brewfile" --no-upgrade
+{{- end -}}
+TMPL
+
+cat <<'TMPL' > "$CHEZMOI_SRC/run_onchange_after_20-macos-upgrade-reminder.sh.tmpl"
+{{- if eq .chezmoi.os "darwin" -}}
+#!/usr/bin/env zsh
+# Versión detectada de macOS: {{ output "sw_vers" "-productVersion" | trim }}
+set -euo pipefail
+echo "[chezmoi] Detectada versión de macOS {{ output "sw_vers" "-productVersion" | trim }}."
+echo "Recuerda revisar permisos TCC tras actualizaciones mayores (Acceso Total al Disco, Accesibilidad, Gestión de apps)."
+{{- end -}}
+TMPL
+
+chmod +x "$CHEZMOI_SRC/run_onchange_after_10-brew-bundle.sh.tmpl"
+chmod +x "$CHEZMOI_SRC/run_onchange_after_20-macos-upgrade-reminder.sh.tmpl"
+
+echo "\n=== [4/4] Aplicando chezmoi e instalando todo el Brewfile ==="
+chezmoi apply --verbose
+
+# Registrar ~/.zprofile y ~/.zshrc en chezmoi para futuras réplicas
+touch "$HOME/.zshrc"
+chezmoi add "$HOME/.zprofile" "$HOME/.zshrc"
+
+echo "\nConsejo: si ya tenías apps instaladas manualmente en /Applications, adóptalas con:"
+echo "  brew install --cask --adopt <nombre-del-cask>"
+echo "Para versionar tus dotfiles en un repositorio privado de Git:"
+echo "  chezmoi cd && git add -A && git commit -m 'init: MacBook Air M5 macOS 27.3'"
+EOF
+chmod +x "$HOME/mac-setup/02-bootstrap-brew-chezmoi.zsh"
+"$HOME/mac-setup/02-bootstrap-brew-chezmoi.zsh"
+
+
+Fase 3: Preferencias del sistema (defaults write), Dock, energía y atajos nativos
+
+Automatizar preferencias con defaults write exige adaptar varios comandos clásicos que dejaron de surtir efecto en macOS 26 y 27 sin emitir errores. En concreto, pruebas documentadas en macOS 27 muestran que el sistema ignora la antigua clave com.apple.screencapture location y lee en su lugar location-screenshot, por lo que el script escribe ambas claves (compatibilidad en dotfiles) y reinicia SystemUIServer . Del mismo modo, desactivar ApplePressAndHoldEnabled aporta una repetición instantánea de teclas sin obstaculizar la escritura en español cuando utilizas el teclado físico ISO de 79 teclas (que dispone de teclas muertas físicas dedicadas para tildes y diéresis, además de ñ); si trabajas con un teclado ANSI estadounidense, deja esa línea comentada o recurre a ⌥+E para acentos agudos .
+
+En el plano de interfaz y ventanas, macOS 26 Tahoe retiró el antiguo Launchpad y macOS 27 mantiene el explorador de apps dentro de Spotlight (⌘+Espacio y luego ⌘+1), razón por la cual dockutil añade la carpeta /Applications en vista cuadrícula al Dock en lugar de un Launchpad.app inexistente . Para el mosaico nativo (Fn+Control+Flechas o Fn+Control+F), poner EnableTiledWindowMargins en false elimina los márgenes vacíos alrededor de las ventanas en pantallas de 13,6 o 15,3 pulgadas . En cambio, dos áreas no deben forzarse con trucos heredados: la antigua clave oculta com.apple.SwiftUI.DisableSolarium dejó de existir tras macOS 26.1 (para mejorar el contraste de Liquid Glass usa el deslizador oficial hacia Tintado en la Fase 9 o reduceTransparency) , y desde macOS 26.4 tanto la reasignación masiva de apps por defecto con utiluti (que dispara una confirmación gráfica por cada tipo de archivo) como el límite de carga del 80 % (que no debe tocarse editando com.apple.powerd.batterygauging.plist) se gestionan mejor desde Ajustes del Sistema .
+
+cat <<'EOF' > "$HOME/mac-setup/03-macos-defaults.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+echo "=== Cerrando Ajustes del Sistema para evitar sobrescrituras en caché cfprefsd ==="
+osascript -e 'tell application "System Settings" to quit' 2>/dev/null || true
+
+echo "=== [1/6] Finder y gestión de archivos ==="
+defaults write NSGlobalDomain AppleShowAllExtensions -bool true
+defaults write com.apple.finder AppleShowAllFiles -bool true
+defaults write com.apple.finder ShowPathbar -bool true
+defaults write com.apple.finder ShowStatusBar -bool true
+defaults write com.apple.finder _FXShowPosixPathInTitle -bool true
+defaults write com.apple.finder FXDefaultSearchScope -string "SCcf"
+defaults write com.apple.finder NewWindowTarget -string "PfHm"
+defaults write com.apple.finder NewWindowTargetPath -string "file://${HOME}/"
+defaults write com.apple.finder FXPreferredViewStyle -string "clmv"
+defaults write com.apple.finder QLEnableTextSelection -bool true
+defaults write NSGlobalDomain QLPanelAnimationDuration -float 0
+defaults write com.apple.desktopservices DSDontWriteNetworkStores -bool true
+defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true
+
+echo "=== [2/6] Dock y gestor nativo de ventanas (WindowManager) ==="
+defaults write com.apple.dock autohide -bool true
+defaults write com.apple.dock autohide-delay -float 0
+defaults write com.apple.dock show-recents -bool false
+defaults write com.apple.dock expose-group-apps -bool true
+defaults write com.apple.dock expose-animation-duration -float 0.1
+defaults write com.apple.dock mru-spaces -bool false
+
+defaults write com.apple.WindowManager EnableTiledWindowMargins -bool false
+defaults write com.apple.WindowManager EnableTopDragToRestore -bool true
+defaults write com.apple.WindowManager TilingWindowPreviewDelay -float 0
+defaults write NSGlobalDomain NSWindowShouldDragOnGesture -bool true
+defaults write NSGlobalDomain NSWindowResizeTime -float 0.001
+
+echo "=== [3/6] Teclado (repetición rápida + navegación Tab completa) y Trackpad ==="
+defaults write NSGlobalDomain KeyRepeat -int 2
+defaults write NSGlobalDomain InitialKeyRepeat -int 15
+defaults write NSGlobalDomain AppleKeyboardUIMode -int 2
+# Nota: seguro en teclado físico ISO español (dispone de teclas muertas físicas para tildes)
+defaults write NSGlobalDomain ApplePressAndHoldEnabled -bool false
+
+# Tocar para hacer clic (Tap to Click)
+defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true
+defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad Clicking -bool true
+defaults -currentHost write NSGlobalDomain com.apple.mouse.tapBehavior -int 1
+
+# Arrastrar con tres dedos (requiere cerrar sesión y volver a entrar para activarse)
+defaults write com.apple.AppleMultitouchTrackpad DragLock -bool false
+defaults write com.apple.AppleMultitouchTrackpad Dragging -bool false
+defaults write com.apple.AppleMultitouchTrackpad TrackpadThreeFingerDrag -bool true
+
+echo "=== [4/6] Capturas de pantalla (clave location-screenshot de macOS 27) ==="
+SCREENSHOT_DIR="$HOME/Pictures/Screenshots"
+mkdir -p "$SCREENSHOT_DIR"
+defaults write com.apple.screencapture location-screenshot -string "$SCREENSHOT_DIR"
+defaults write com.apple.screencapture location -string "$SCREENSHOT_DIR"
+
+echo "=== [5/6] Gestión de energía conservadora (pmset) ==="
+# Pantalla en reposo tras 5 min con batería y 15 min enchufado
+sudo pmset -b displaysleep 5
+sudo pmset -c displaysleep 15
+# Opcional: activar Modo de bajo consumo automático solo con batería
+# sudo pmset -b lowpowermode 1
+
+echo "=== [6/6] Reconstruyendo Dock minimalista con dockutil ==="
+if command -v dockutil >/dev/null 2>&1; then
+  dockutil --remove all --no-restart
+  for app in \
+    "/Applications/Safari.app" \
+    "/System/Applications/Mail.app" \
+    "/System/Applications/Calendar.app" \
+    "/System/Applications/Notes.app" \
+    "/System/Applications/Utilities/Terminal.app" \
+    "/Applications/Brave Browser.app" \
+    "/Applications/OrbStack.app"; do
+    [[ -d "$app" ]] && dockutil --add "$app" --no-restart
+  done
+  # Carpeta Aplicaciones en el Dock para suplir la ausencia del Launchpad clásico en macOS 27
+  dockutil --add "/Applications" --view grid --display folder --sort name --no-restart
+  dockutil --add "$HOME/Downloads" --view fan --display stack --sort dateadded --no-restart
+fi
+
+echo "=== Reiniciando procesos afectados (Finder, Dock, SystemUIServer, WindowManager) ==="
+killall Finder Dock SystemUIServer WindowManager 2>/dev/null || true
+
+echo "\nAjustes aplicados. Cierra sesión y vuelve a iniciarla para activar el arrastre con tres dedos y KeyRepeat."
+EOF
+chmod +x "$HOME/mac-setup/03-macos-defaults.zsh"
+"$HOME/mac-setup/03-macos-defaults.zsh"
+
+Si ocasionalmente percibes tirones al desplazarte en Safari 27 (un síntoma reportado por usuarios en compilaciones recientes de Safari 27), existe una mitigación temporal —que exige Acceso Total al Disco para Terminal— mediante defaults write com.apple.Safari NSApplicationUpdateCycleEnabled -bool false, reversible con defaults delete com.apple.Safari NSApplicationUpdateCycleEnabled . Y si necesitas un límite de carga inferior al 80 % gestionable desde Terminal en lugar del deslizador nativo de macOS 27 (rango 80–100 %), puedes recurrir a la utilidad abierta batt tras desactivar la Carga optimizada y el límite integrado en Ajustes, teniendo en cuenta que macOS 27 seguirá ejecutando sus ciclos periódicos de calibración al 100 % :
+
+# Opcional: solo si necesitas límite <80 % vía CLI (para 80 % exactos usa el ajuste nativo de macOS 27)
+brew install batt
+sudo brew services start batt
+sudo batt limit 75
+batt status
+# Para revertirlo: sudo brew services stop batt && brew uninstall batt
+
+
+Fase 4: Endurecimiento con Touch ID para sudo, cortafuegos nativo y auditoría BTM
+
+El endurecimiento diario en un portátil de trabajo debe reforzar la seguridad sin introducir fricciones innecesarias. Dos configuraciones de consola resultan prioritarias: habilitar Touch ID para sudo en /etc/pam.d/sudo_local (archivo oficial incluido desde macOS Sonoma que sobrevive a las actualizaciones del sistema, a diferencia de modificar /etc/pam.d/sudo)  y activar el cortafuegos de aplicaciones con modo invisible (Stealth Mode), puesto que en instalaciones limpias de macOS 27 viene apagado por defecto (State = 0) .
+
+Al editar PAM conviene respetar dos precauciones estrictas. Primero, abre una segunda ventana de Terminal con sudo -s y mantenla abierta hasta verificar el resultado: un error tipográfico en /etc/pam.d/sudo_local puede bloquear cualquier nueva invocación de sudo, pero esa consola root activa te permitirá borrar o corregir el archivo de inmediato . Segundo, coloca pam_reattach.so encima de pam_tid.so con su ruta absoluta de Apple Silicon (/opt/homebrew/lib/pam/pam_reattach.so), usando optional (evita quedarse bloqueado si más adelante desinstalas el paquete) y ignore_ssh (evita que una sesión tmux remota por SSH quede esperando una huella física en el portátil) .
+
+Para el cortafuegos, descarta cualquier receta heredada que escriba en /Library/Preferences/com.apple.alf.plist, ya que macOS 15 dejó de usar ese archivo de propiedades para estas opciones y Apple remite a /usr/libexec/ApplicationFirewall/socketfilterfw . El modo invisible hace que el Mac deje de responder a sondas ICMP (ping) y a intentos hacia puertos cerrados mientras mantiene operativos los servicios que hayas permitido; no actives --setblockall salvo en redes hostiles, porque bloquea escuchadores locales autorizados . Por último, sfltool dumpbtm audita todos los agentes persistentes y elementos en segundo plano, incluidos los que la interfaz gráfica no siempre detalla .
+
+cat <<'EOF' > "$HOME/mac-setup/04-hardening.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+TMP_SUDO_LOCAL=""
+trap '[[ -n "$TMP_SUDO_LOCAL" ]] && rm -f "$TMP_SUDO_LOCAL"' EXIT
+
+echo "========================================================================="
+echo "ADVERTENCIA DE SEGURIDAD PAM:"
+echo "Antes de continuar, abre OTRA ventana de Terminal y ejecuta:  sudo -s"
+echo "Mantén esa ventana abierta hasta confirmar que 'sudo -v' pide Touch ID."
+echo "========================================================================="
+read -r "_?Pulsa Intro cuando tengas abierta la sesión root de respaldo..."
+
+echo "\n=== [1/3] Configurando Touch ID persistente para sudo (/etc/pam.d/sudo_local) ==="
+PAM_REATTACH="$(brew --prefix)/lib/pam/pam_reattach.so"
+TMP_SUDO_LOCAL="/tmp/sudo_local.$"
+
+{
+  echo "# sudo_local: configuración local persistente ante actualizaciones de macOS"
+  if [[ -f "$PAM_REATTACH" ]]; then
+    echo "auth       optional       ${PAM_REATTACH} ignore_ssh"
+  else
+    echo "# Nota: instala 'brew install pam-reattach' para soporte Touch ID en tmux"
+  fi
+  echo "auth       sufficient     pam_tid.so"
+} > "$TMP_SUDO_LOCAL"
+
+sudo install -m 0444 -o root -g wheel "$TMP_SUDO_LOCAL" /etc/pam.d/sudo_local
+rm -f "$TMP_SUDO_LOCAL"
+TMP_SUDO_LOCAL=""
+
+echo "Contenido final de /etc/pam.d/sudo_local:"
+cat /etc/pam.d/sudo_local
+
+echo "\nProbando autenticación biométrica (debe aparecer la hoja de Touch ID):"
+sudo -k
+sudo -v
+
+echo "\n=== [2/3] Activando cortafuegos nativo y modo invisible (socketfilterfw) ==="
+FW="/usr/libexec/ApplicationFirewall/socketfilterfw"
+sudo "$FW" --setglobalstate on
+sudo "$FW" --setstealthmode on
+echo "Estado del cortafuegos:"
+"$FW" --getglobalstate
+"$FW" --getstealthmode
+
+echo "\n=== [3/3] Auditoría de elementos de inicio y agentes en segundo plano (BTM) ==="
+BTM_REPORT="$HOME/.local/log/btm-audit-$(date +%Y%m%d).txt"
+sfltool dumpbtm > "$BTM_REPORT"
+echo "Volcado completo guardado en: $BTM_REPORT"
+echo "Resumen de desarrolladores/elementos de terceros detectados (excluyendo com.apple.*):"
+grep -E 'Name:|Developer Name:|Bundle Identifier:' "$BTM_REPORT" \
+  | grep -v 'com\.apple\.' \
+  | head -n 40 || true
+EOF
+chmod +x "$HOME/mac-setup/04-hardening.zsh"
+"$HOME/mac-setup/04-hardening.zsh"
+
+
+Fase 5: Productividad, contenedores con OrbStack e IA local con Ollama/MLX
+
+La arquitectura del MacBook Air M5 de 24 GB define una envolvente muy concreta para ejecutar modelos locales y contenedores sin disparar el intercambio a disco. Según las pruebas publicadas por Apple, los aceleradores neuronales integrados en cada núcleo de la GPU del M5 multiplican hasta por 4 la velocidad de procesamiento del prompt inicial (time-to-first-token) respecto al M4 . No obstante, la generación sostenida de tokens depende principalmente del ancho de banda de memoria unificada (153 GB/s, un 28 % más que el M4) , y según mediciones térmicas independientes (Notebookcheck y pruebas de prensa tecnológica), el chasis sin ventilador pasa de ráfagas iniciales de 23–24 W a una potencia sostenida de 9 W en el modelo de 13 pulgadas y 11 W en el de 15 pulgadas . En paralelo, sustituir Docker Desktop por OrbStack permite usar memoria dinámica que regresa a macOS en cuanto detienes tus contenedores, reduciendo alrededor de un 60 % la RAM en reposo según comparativas de referencia sobre Apple Silicon .
+
+http://googleusercontent.com/visual_element_1
+
+Desde marzo de 2026, Ollama utiliza el marco MLX de Apple en Apple Silicon; las pruebas publicadas por el propio fabricante muestran ganancias del 57 % en prefill y del 93 % en decodificación en modelos compatibles como Qwen3.5-35B-A3B, mientras que el formato NVFP4 reduce aproximadamente a la mitad la pérdida de perplejidad frente a Q4_K_M en Gemma 4 12B (17,95 frente a 18,36 respecto a 17,54 en BF16) . Conviene recordar que el motor ejecutado depende de la etiqueta del modelo: las etiquetas -mlx y -nvfp4 corren sobre MLX, mientras que las etiquetas GGUF antiguas siguen empleando llama.cpp . En 24 GB de RAM, una biblioteca diaria equilibrada combina gemma4:12b-mlx (7,7–8,0 GB en el catálogo de Ollama) para consultas rápidas y multimodales , gemma4:26b-nvfp4 (arquitectura MoE de 25,2B totales con solo 3,8B parámetros activos; estimaciones comunitarias y mediciones de usuarios en M5 de 24 GB sitúan su generación en torno a 35–50 tokens/s gracias a los 153 GB/s) para razonamiento y análisis de documentos , y nomic-embed-text (274 MB) para índices vectoriales locales .
+
+Para que Ollama conserve su afinación entre reinicios, exportar variables OLLAMA_* en ~/.zshrc no surte efecto sobre Ollama.app, y llamar manualmente a launchctl setenv se pierde al reiniciar el equipo . La solución persistente consiste en desmarcar Start on login en el icono de barra de menús de Ollama (evitando condiciones de carrera al arrancar) e inyectar el entorno desde un LaunchAgent (~/Library/LaunchAgents/local.ollama.env.plist) con OLLAMA_FLASH_ATTENTION=1, OLLAMA_KV_CACHE_TYPE=q8_0, OLLAMA_CONTEXT_LENGTH=16384 (frente a los 4.096 tokens por defecto), OLLAMA_KEEP_ALIVE=5m (libera la RAM al quedar inactivo) y OLLAMA_HOST=127.0.0.1:11434 (impide exponer la API sin autenticación fuera del portátil) .
+
+En cuanto a contenedores, acotar OrbStack a 8192 MiB de RAM y 4 núcleos de CPU con power.pause_in_sleep true evita que una pila de desarrollo entre en conflicto con modelos cargados en GPU . Recuerda también el matiz de licencia: OrbStack es gratuito únicamente para uso personal no comercial; cualquier actividad profesional, autónoma o de empresa exige el plan Pro ($8/usuario/mes en facturación anual según tarifas verificadas en 2026) .
+
+cat <<'EOF' > "$HOME/mac-setup/05-ai-orbstack-productivity.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+echo "=== [1/5] Creando LaunchAgent persistente para variables MLX/KV de Ollama ==="
+PLIST_DIR="$HOME/Library/LaunchAgents"
+OLLAMA_PLIST="$PLIST_DIR/local.ollama.env.plist"
+mkdir -p "$PLIST_DIR"
+
+# Nota: si trasladas modelos a un SSD externo APFS, configúralo en Ollama -> Ajustes
+# (opción más persistente que OLLAMA_MODELS vía launchctl) o añádelo aquí.
+cat <<PLIST > "$OLLAMA_PLIST"
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.ollama.env</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>-c</string>
+    <string>/bin/launchctl setenv OLLAMA_HOST "127.0.0.1:11434"; /bin/launchctl setenv OLLAMA_FLASH_ATTENTION "1"; /bin/launchctl setenv OLLAMA_KV_CACHE_TYPE "q8_0"; /bin/launchctl setenv OLLAMA_CONTEXT_LENGTH "16384"; /bin/launchctl setenv OLLAMA_KEEP_ALIVE "5m"</string>
+  </array>
+  <key>RunAtLoad</key>
+  <true/>
+</dict>
+</plist>
+PLIST
+
+plutil -lint "$OLLAMA_PLIST"
+launchctl bootout "gui/$(id -u)/local.ollama.env" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$OLLAMA_PLIST"
+launchctl kickstart -k "gui/$(id -u)/local.ollama.env" || true
+
+echo "Reiniciando Ollama.app para heredar las variables de entorno..."
+osascript -e 'quit app "Ollama"' 2>/dev/null || true
+sleep 2
+open -a "Ollama"
+sleep 4
+
+echo "\n=== [2/5] Descargando modelos recomendados para 24 GB (MLX/NVFP4) ==="
+if command -v ollama >/dev/null 2>&1; then
+  # Modelo diario rápido y multimodal (~7,7-8,0 GB en biblioteca Ollama)
+  ollama pull gemma4:12b-mlx
+  # Modelo MoE de alta capacidad (25,2B totales / 3,8B activos)
+  ollama pull gemma4:26b-nvfp4
+  # Embeddings locales ligeros (274 MB)
+  ollama pull nomic-embed-text
+  echo "Verificando escucha exclusiva en loopback (127.0.0.1:11434):"
+  lsof -iTCP:11434 -sTCP:LISTEN || true
+else
+  echo "AVISO: abre Ollama.app una vez y aprueba la creación del enlace CLI; luego reejecuta este paso."
+fi
+
+echo "\n=== [3/5] Instalando auxiliar temporal de techo GPU (iogpu.wired_limit_mb) ==="
+# Script bajo demanda (NO persistente) solo para cargas densas puntuales cercanas al techo GPU
+cat <<'HELPER' > "$HOME/.local/bin/ai-gpu-limit"
+#!/usr/bin/env zsh
+set -euo pipefail
+# Ajuste no documentado ni soportado oficialmente por Apple; se restablece al reiniciar.
+# En 24 GB, deja al menos 4-6 GB libres para macOS (máximo prudente: 18432-20480 MiB).
+case "${1:-status}" in
+  high)
+    echo "Elevando iogpu.wired_limit_mb a 18432 MiB (deja ~6 GB para macOS)..."
+    sudo sysctl iogpu.wired_limit_mb=18432
+    ;;
+  reset)
+    echo "Restaurando límite GPU por defecto del sistema (0)..."
+    sudo sysctl iogpu.wired_limit_mb=0
+    ;;
+  status)
+    sysctl iogpu.wired_limit_mb hw.memsize
+    ;;
+  *)
+    echo "Uso: ai-gpu-limit [status|high|reset]"
+    exit 1
+    ;;
+esac
+HELPER
+chmod +x "$HOME/.local/bin/ai-gpu-limit"
+
+echo "\n=== [4/5] Configurando límites conservadores de OrbStack ==="
+if command -v orb >/dev/null 2>&1; then
+  orb config set memory_mib 8192
+  orb config set cpu 4
+  orb config set rosetta true
+  orb config set power.pause_in_sleep true
+  orb config set app.start_at_login false
+  orb stop 2>/dev/null || true
+  echo "Configuración actual de OrbStack:"
+  orb config show
+else
+  echo "AVISO: abre /Applications/OrbStack.app una vez para completar la configuración inicial y vuelve a ejecutar."
+fi
+
+echo "\n=== [5/5] Comprobando Espanso y CLI de Atajos ==="
+if command -v espanso >/dev/null 2>&1; then
+  echo "Espanso instalado ($(espanso --version 2>/dev/null || echo 'listo'))."
+  echo "Abre /Applications/Espanso.app después de conceder permiso de Accesibilidad en Fase 9."
+fi
+echo "Atajos accesibles desde Terminal (shortcuts list):"
+shortcuts list | head -n 10 || true
+EOF
+chmod +x "$HOME/mac-setup/05-ai-orbstack-productivity.zsh"
+"$HOME/mac-setup/05-ai-orbstack-productivity.zsh"
+
+
+Fase 6: Gestión avanzada del SSD de 512 GB, memoria y descarga en disco externo
+
+En un SSD interno soldado de 512 GB, el cuidado preventivo pasa por ignorar los «limpiadores de RAM» comerciales —que suelen resultar contraproducentes en macOS al purgar cachés útiles y forzar más tráfico de intercambio (swap) — y evitar operar cerca del 90–95 % de ocupación, manteniendo un margen libre holgado (por ejemplo, ≥75 GB como referencia práctica, muy por encima del mínimo de 20–30 GB que Time Machine suele requerir para crear instantáneas locales APFS sin arrojar el error 49) . También resulta fundamental vigilar las instantáneas locales APFS que inflan la categoría «Datos del sistema» y descargar librerías pesadas o cachés de IA a un SSD externo formateado en APFS mediante Thunderbolt 4 .
+
+Respecto a la longevidad de la NAND, Apple no publica ninguna cifra oficial de TBW (Terabytes Written) para los SSD internos de sus Mac; en consecuencia, cualquier herramienta que muestre una «vida restante exacta» basada en TBW supuestos está extrapolando datos inexistentes . La forma rigurosa de auditar el desgaste consiste en capturar periódicamente los cuatro contadores reales del registro de salud NVMe mediante smartctl -a /dev/disk0: Data Units Written (multiplicando el entero bruto por 512.000 bytes para obtener los bytes escritos por el host), Percentage Used, Available Spare y Media and Data Integrity Errors . Para iCloud Drive, utiliza siempre brctl evict cuando quieras liberar copias locales conservando los archivos en la nube —nunca rm, que propagaría el borrado al resto de dispositivos— y descarta fileproviderctl evict, retirado desde macOS 15.3 . Por último, al derivar modelos de Hugging Face a un SSD externo, configura HF_HUB_CACHE y nunca HF_HOME, para mantener tu token de acceso guardado dentro del volumen cifrado interno .
+
+cat <<'EOF' > "$HOME/mac-setup/06-ssd-storage-health.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+echo "=== [1/4] Instalando monitor honesto de salud SSD NVMe y presión de memoria ==="
+cat <<'SCRIPT' > "$HOME/.local/bin/ssd-health-log"
+#!/usr/bin/env zsh
+set -euo pipefail
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+
+LOG_CSV="$HOME/.local/log/ssd-nvme-baseline.csv"
+INTERNAL_DISK=$(diskutil list internal physical | awk '/^\/dev\/disk/ {print $1; exit}')
+INTERNAL_DISK="${INTERNAL_DISK:-/dev/disk0}"
+
+if [[ ! -f "$LOG_CSV" ]]; then
+  echo "fecha,disco,data_units_written,tb_escritos_host,percentage_used,available_spare,media_errors,espacio_libre_gb,swap_usado" > "$LOG_CSV"
+fi
+
+# En Apple Silicon smartctl suele leer NVMe sin sudo; sudo -n evita bloquear tareas desatendidas launchd
+SMART_OUT=$(smartctl -a "$INTERNAL_DISK" 2>/dev/null || sudo -n smartctl -a "$INTERNAL_DISK" 2>/dev/null || true)
+DUW=$(echo "$SMART_OUT" | awk -F':' '/Data Units Written/ {sub(/\[.*/, "", $2); gsub(/[^0-9]/, "", $2); print $2; exit}')
+# Cálculo exacto NVMe: Data Units Written * 512,000 bytes / 10^12 = TB decimales
+TB_WRITTEN=$(awk -v d="${DUW:-0}" 'BEGIN {if (d == "" || d == 0) print "NA"; else printf "%.2f", (d * 512000) / 1000000000000}')
+PCT_USED=$(echo "$SMART_OUT" | awk -F':' '/Percentage Used/ {gsub(/[^0-9%]/, "", $2); print $2; exit}')
+SPARE=$(echo "$SMART_OUT" | awk -F':' '/Available Spare:/ {gsub(/[^0-9%]/, "", $2); print $2; exit}')
+MERR=$(echo "$SMART_OUT" | awk -F':' '/Media and Data Integrity Errors/ {gsub(/[^0-9]/, "", $2); print $2; exit}')
+FREE_GB=$(df -g /System/Volumes/Data | awk 'NR==2 {print $4}')
+SWAP_USED=$(sysctl -n vm.swapusage | awk -F'used = ' '{print $2}' | awk '{print $1}')
+
+LINE="$(date +%Y-%m-%dT%H:%M:%S),${INTERNAL_DISK},${DUW:-NA},${TB_WRITTEN},${PCT_USED:-NA},${SPARE:-NA},${MERR:-NA},${FREE_GB},${SWAP_USED:-NA}"
+echo "$LINE" >> "$LOG_CSV"
+echo "Registro NVMe guardado en $LOG_CSV:"
+echo "  $LINE"
+echo "Presión de memoria:"
+memory_pressure | tail -n 1
+top -l 1 -s 0 | grep PhysMem || true
+SCRIPT
+chmod +x "$HOME/.local/bin/ssd-health-log"
+"$HOME/.local/bin/ssd-health-log"
+
+echo "\n=== [2/4] Instalando asistente seguro para adelgazar instantáneas APFS (Datos del sistema) ==="
+cat <<'SCRIPT' > "$HOME/.local/bin/thin-apfs-snapshots"
+#!/usr/bin/env zsh
+set -euo pipefail
+TARGET_GB="${1:-20}"
+BYTES=$(( TARGET_GB * 1000000000 ))
+echo "Instantáneas locales APFS actuales:"
+tmutil listlocalsnapshots /
+echo "\nSolicitando a macOS adelgazar hasta ${TARGET_GB} GB (urgencia 4, sin dañar copias válidas)..."
+sudo tmutil thinlocalsnapshots / "$BYTES" 4
+echo "Espacio disponible tras adelgazado:"
+df -h /System/Volumes/Data
+SCRIPT
+chmod +x "$HOME/.local/bin/thin-apfs-snapshots"
+
+echo "\n=== [3/4] Instalando utilidad segura de desalojo local iCloud Drive (brctl evict) ==="
+cat <<'SCRIPT' > "$HOME/.local/bin/icloud-evict-folder"
+#!/usr/bin/env zsh
+set -euo pipefail
+TARGET_DIR="${1:-}"
+if [[ -z "$TARGET_DIR" || ! -d "$TARGET_DIR" ]]; then
+  echo "Uso: icloud-evict-folder <ruta-carpeta-dentro-de-iCloud-Drive>"
+  echo "Libera la copia local sin borrar el archivo en la nube."
+  exit 1
+fi
+echo "Verificando estado del demonio CloudDocs:"
+brctl status | head -n 15 || true
+echo "Desalojando archivos locales descargados en: $TARGET_DIR"
+find "$TARGET_DIR" -type f ! -name "*.icloud" -print0 | while IFS= read -r -d '' f; do
+  brctl evict "$f" || true
+done
+echo "Operación completada. Para volver a descargar un archivo: brctl download <ruta>"
+SCRIPT
+chmod +x "$HOME/.local/bin/icloud-evict-folder"
+
+echo "\n=== [4/4] Plantilla de descarga de modelos IA a SSD externo APFS ==="
+cat <<'SCRIPT' > "$HOME/.local/bin/link-external-ai-ssd"
+#!/usr/bin/env zsh
+set -euo pipefail
+VOL_NAME="${1:-}"
+if [[ -z "$VOL_NAME" || ! -d "/Volumes/$VOL_NAME" ]]; then
+  echo "Uso: link-external-ai-ssd <NombreVolumenAPFS>"
+  echo "Volúmenes externos montados actualmente:"
+  ls -1 /Volumes
+  exit 1
+fi
+BASE="/Volumes/$VOL_NAME/AI-Cache"
+mkdir -p "$BASE/hf-hub" "$BASE/ollama-models"
+
+# Mover SOLO HF_HUB_CACHE (nunca HF_HOME, para mantener el token en el disco cifrado interno)
+if ! grep -q 'export HF_HUB_CACHE=' "$HOME/.zshrc" 2>/dev/null; then
+  echo "export HF_HUB_CACHE=\"$BASE/hf-hub\"" >> "$HOME/.zshrc"
+fi
+echo "Añadido HF_HUB_CACHE=$BASE/hf-hub a ~/.zshrc."
+echo "Para Ollama, configura '$BASE/ollama-models' en Ollama -> Ajustes (más persistente que launchctl)."
+SCRIPT
+chmod +x "$HOME/.local/bin/link-external-ai-ssd"
+
+echo "\nFase 6 completada. Utilidades disponibles en ~/.local/bin:"
+echo "  ssd-health-log | thin-apfs-snapshots [GB] | icloud-evict-folder <ruta> | link-external-ai-ssd <Volumen>"
+EOF
+chmod +x "$HOME/mac-setup/06-ssd-storage-health.zsh"
+"$HOME/mac-setup/06-ssd-storage-health.zsh"
+
+
+Fase 7: Mantenimiento desatendido con homebrew-autoupdate, topgrade y launchd
+
+Un esquema de mantenimiento verdaderamente silencioso reparte responsabilidades entre tres capas complementarias. La primera capa es domt4/autoupdate, que en versiones recientes de Homebrew requiere otorgar confianza explícita al comando externo (brew trust --command domt4/autoupdate/autoupdate) . Programándolo con una hora de reloj fija (13:00) en lugar de un intervalo relativo se emplea StartCalendarInterval de launchd sin deriva horaria, y el modificador --ac-only restringe la tarea a momentos en que el Mac está conectado a la corriente . Omitir --sudo mantiene la ejecución desatendida; si prefieres incluir también casks con instalador .pkg, añade --sudo para que pinentry-mac muestre un diálogo de contraseña . Para evitar que las aplicaciones actualizadas desaparezcan del Dock, autoriza ~/Library/Application Support/com.github.domt4.homebrew-autoupdate/brew_autoupdate, ruby y Terminal.app en Privacidad y seguridad > Gestión de apps durante la Fase 9 .
+
+La segunda capa es topgrade bajo demanda: con un único comando actualiza paquetes de Homebrew y ecosistemas de desarrollo, ejecutando al final un volcado automático del Brewfile dentro de chezmoi desde [post_commands] . Su perfil ~/.config/topgrade.toml desactiva el paso system para evitar bloqueos por la petición interactiva de Propietario de Volumen en Apple Silicon . La tercera capa es un agente semanal launchd (local.mac.weekly-health, domingos a las 11:00) construido con rutas absolutas —ya que launchd no expande ~ ni $HOME— que guarda el estado del SSD NVMe, consulta pasivamente el catálogo de macOS con softwareupdate --list --no-scan, elimina dependencias huérfanas con brew autoremove y rota informes con más de 30 días .
+
+cat <<'EOF' > "$HOME/mac-setup/07-unattended-maintenance.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)"
+
+echo "=== [1/3] Configurando homebrew-autoupdate (con confianza de comando explícita) ==="
+brew tap domt4/autoupdate
+brew trust --command domt4/autoupdate/autoupdate
+brew autoupdate delete 2>/dev/null || true
+
+# Ejecución diaria a las 13:00 (StartCalendarInterval), solo con corriente AC,
+# actualizando, limpiando caché y notificando únicamente ante errores.
+# Si deseas incluir casks con instalador .pkg (diálogo pinentry-mac), añade --sudo
+brew autoupdate start 13:00 --upgrade --cleanup --ac-only --notify-on-error
+brew autoupdate status
+
+echo "\n=== [2/3] Generando configuración ~/.config/topgrade.toml ==="
+mkdir -p "$HOME/.config"
+CHEZMOI_SRC="$(chezmoi source-path)"
+
+cat <<TOML > "$HOME/.config/topgrade.toml"
+[misc]
+cleanup = true
+no_retry = true
+# Desactivamos 'system' porque en Apple Silicon exige autenticación interactiva de Volume Owner
+disable = ["system"]
+
+[brew]
+autoremove = true
+greedy_cask = false
+
+[post_commands]
+"Actualizar Brewfile en chezmoi" = "/opt/homebrew/bin/brew bundle dump --force --describe --file=${CHEZMOI_SRC}/Brewfile"
+TOML
+
+chezmoi add "$HOME/.config/topgrade.toml" 2>/dev/null || true
+
+echo "\n=== [3/3] Creando agente semanal launchd de telemetría e higiene (domingos 11:00) ==="
+HEALTH_SCRIPT="$HOME/.local/bin/mac-weekly-health.zsh"
+cat <<'SCRIPT' > "$HEALTH_SCRIPT"
+#!/usr/bin/env zsh
+set -euo pipefail
+export PATH="/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+
+LOG_DIR="$HOME/.local/log"
+mkdir -p "$LOG_DIR"
+REPORT="$LOG_DIR/weekly-health-$(date +%Y-%m-%d).log"
+
+{
+  echo "=== Informe semanal de salud MacBook Air M5 ($(date)) ==="
+  echo "\n--- 1. Espacio en disco APFS ---"
+  df -h /System/Volumes/Data
+  echo "\n--- 2. Instantáneas locales Time Machine ---"
+  tmutil listlocalsnapshots / || true
+  echo "\n--- 3. Telemetría NVMe SSD y memoria ---"
+  "$HOME/.local/bin/ssd-health-log" || true
+  echo "\n--- 4. Comprobación pasiva de actualizaciones macOS ---"
+  /usr/sbin/softwareupdate --list --no-scan || true
+  echo "\n--- 5. Paquetes Homebrew obsoletos y limpieza de dependencias ---"
+  brew autoremove || true
+  brew outdated || true
+  echo "\n--- 6. Verificación de contenedores OrbStack ---"
+  orb status 2>/dev/null || true
+} > "$REPORT" 2>&1
+
+# Rotar informes con más de 30 días
+find "$LOG_DIR" -name "weekly-health-*.log" -mtime +30 -delete 2>/dev/null || true
+SCRIPT
+chmod +x "$HEALTH_SCRIPT"
+
+WEEKLY_PLIST="$HOME/Library/LaunchAgents/local.mac.weekly-health.plist"
+cat <<PLIST > "$WEEKLY_PLIST"
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>local.mac.weekly-health</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/zsh</string>
+    <string>${HEALTH_SCRIPT}</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Weekday</key>
+    <integer>0</integer>
+    <key>Hour</key>
+    <integer>11</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>${HOME}/.local/log/weekly-health.stdout.log</string>
+  <key>StandardErrorPath</key>
+  <string>${HOME}/.local/log/weekly-health.stderr.log</string>
+  <key>Nice</key>
+  <integer>10</integer>
+</dict>
+</plist>
+PLIST
+
+plutil -lint "$WEEKLY_PLIST"
+launchctl bootout "gui/$(id -u)/local.mac.weekly-health" 2>/dev/null || true
+launchctl bootstrap "gui/$(id -u)" "$WEEKLY_PLIST"
+launchctl print "gui/$(id -u)/local.mac.weekly-health" | grep -E 'state =|path =' || true
+EOF
+chmod +x "$HOME/mac-setup/07-unattended-maintenance.zsh"
+"$HOME/mac-setup/07-unattended-maintenance.zsh"
+
+
+Fase 8: Estrategia de copias de seguridad 3-2-1 automatizable
+
+La regla 3-2-1 exige mantener 3 copias de los datos, en 2 soportes independientes y con al menos 1 copia fuera de tu domicilio. Conviene recalcar que iCloud Drive es una herramienta de sincronización, no una copia de seguridad: cualquier borrado o corrupción local se propaga rápidamente al resto de tus dispositivos . Para un MacBook Air de 512 GB, la arquitectura más sólida combina Time Machine cifrado en APFS —en un disco externo dedicado o en un NAS mediante SMB, puesto que macOS 27 retiró definitivamente AFP y el soporte de AirPort Time Capsule — con una capa cifrada en la nube apoyada en Arq 7 + almacenamiento de objetos (Backblaze B2 o IDrive e2), Arq Premium o Backblaze Personal .
+
+http://googleusercontent.com/visual_element_2
+
+Al preparar un disco externo APFS cifrado para Time Machine desde Terminal existe un requisito imprescindible: incluir el indicador -role T al crear el volumen dentro del contenedor APFS (diskutil apfs addVolume ... -role T). Si se omite -role T, macOS reemplaza el volumen recién creado por uno propio al registrarlo en Time Machine . Por prudencia, el script siguiente nunca formatea ningún disco de manera automática; en su lugar, registra exclusiones inteligentes por ruta fija (-p) para artefactos regenerables pesados (modelos de Ollama, cachés de Hugging Face, discos virtuales de OrbStack y cachés de Homebrew), instala un asistente interactivo con protección que bloquea cualquier disco interno y consulta el estado de arqc si decides instalar el cask de Arq 7 .
+
+cat <<'EOF' > "$HOME/mac-setup/08-backups-321.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+echo "=== [1/3] Aplicando exclusiones inteligentes de Time Machine (artefactos regenerables) ==="
+EXCLUSIONS=(
+  "$HOME/.ollama/models"
+  "$HOME/.cache/huggingface"
+  "$HOME/.orbstack"
+  "$HOME/Library/Caches"
+  "/opt/homebrew/Caches"
+  "$HOME/Downloads"
+)
+for p in "${EXCLUSIONS[@]}"; do
+  if [[ -e "$p" ]]; then
+    sudo tmutil addexclusion -p "$p"
+    echo "Excluido de Time Machine (ruta fija): $p"
+  fi
+done
+
+echo "\n=== [2/3] Instalando asistente seguro de disco APFS cifrado Time Machine (-role T) ==="
+cat <<'SCRIPT' > "$HOME/.local/bin/setup-tm-encrypted-disk"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+echo "Discos externos detectados:"
+diskutil list external
+
+RAW_DISK_ID="${1:-}"
+DISK_ID="${RAW_DISK_ID#/dev/}"
+VOL_NAME="${2:-TM-AirM5}"
+
+if [[ -z "$DISK_ID" ]]; then
+  echo "\nUso: setup-tm-encrypted-disk <diskX> [NombreVolumen]"
+  echo "Ejemplo: setup-tm-encrypted-disk disk4 TM-AirM5"
+  echo "NOTA NAS (macOS 27 eliminó AFP): para NAS SMB usa directamente:"
+  echo "  sudo tmutil setdestination -a 'smb://usuario@192.168.1.X/TimeMachine'"
+  exit 1
+fi
+
+if diskutil info "/dev/${DISK_ID}" 2>/dev/null | grep -qi "Device Location:.*Internal"; then
+  echo "ERROR CRITICO: /dev/${DISK_ID} es un disco interno del sistema. Operación abortada."
+  exit 1
+fi
+
+echo "\nATENCION: SE BORRARAN TODOS LOS DATOS DE /dev/${DISK_ID} PARA CREAR VOLUMEN APFS CIFRADO."
+read -r "CONFIRM?Escribe BORRAR para continuar: "
+[[ "$CONFIRM" == "BORRAR" ]] || { echo "Cancelado."; exit 1; }
+
+read -rs "TM_PASS?Introduce la contraseña de cifrado para el volumen Time Machine: "
+echo ""
+read -rs "TM_PASS2?Confirma la contraseña: "
+echo ""
+[[ "$TM_PASS" == "$TM_PASS2" && -n "$TM_PASS" ]] || { echo "Las contraseñas no coinciden."; exit 1; }
+
+echo "Creando contenedor APFS con tabla GPT en /dev/${DISK_ID}..."
+diskutil eraseDisk APFS "TM-Temp" GPT "/dev/${DISK_ID}"
+
+# Localizar el contenedor APFS recién creado sobre el disco físico indicado
+CONTAINER=$(diskutil apfs list | awk -v d="${DISK_ID}s" '/Container disk/ {c=$3} $0 ~ ("Physical Store " d) {print c; exit}')
+if [[ -z "$CONTAINER" ]]; then
+  unset TM_PASS TM_PASS2
+  echo "No se pudo detectar automáticamente el contenedor APFS. Revisa 'diskutil apfs list'."
+  exit 1
+fi
+
+echo "Eliminando volumen temporal y creando volumen cifrado con rol Time Machine (-role T) en $CONTAINER..."
+diskutil apfs deleteVolume "/Volumes/TM-Temp"
+diskutil apfs addVolume "$CONTAINER" APFS "$VOL_NAME" -role T -passphrase "$TM_PASS"
+unset TM_PASS TM_PASS2
+
+sudo diskutil enableOwnership "/Volumes/$VOL_NAME"
+sudo tmutil enable
+sudo tmutil setdestination -a "/Volumes/$VOL_NAME"
+
+echo "\nVolumen registrado. Verificando destino:"
+tmutil destinationinfo
+echo "\nPASO GRAFICO PARA DESBLOQUEO AUTOMATICO EN LLAVERO:"
+echo "  1. Ejecuta: diskutil eject \"/Volumes/$VOL_NAME\""
+echo "  2. Vuelve a conectar el cable del disco."
+echo "  3. Introduce la contraseña en el diálogo de macOS y marca 'Recordar esta contraseña en el llavero'."
+echo "  4. Lanza la primera copia con: tmutil startbackup"
+SCRIPT
+chmod +x "$HOME/.local/bin/setup-tm-encrypted-disk"
+
+echo "\n=== [3/3] Comprobando CLI de Arq 7 (arqc) para copia externa en la nube ==="
+if command -v arqc >/dev/null 2>&1; then
+  echo "Planes de copia configurados en Arq 7:"
+  arqc listBackupPlans || true
+  echo "\nEstado de salud de copias Arq 7:"
+  arqc stats || true
+  echo "\nComandos útiles de automatización Arq 7:"
+  echo "  arqc startBackupPlan <UUID>   | arqc stopBackupPlan <UUID>"
+  echo "  arqc pauseBackups 120         | arqc resumeBackups"
+  echo "  arqc cacheUsage"
+else
+  echo "arqc no detectado. Si optas por Arq 7 + Backblaze B2/IDrive e2 (o Arq Premium):"
+  echo "  brew install --cask arq"
+  echo "  Luego configura el bucket B2 (con inmutabilidad/Object Lock) y cifrado en Arq.app."
+fi
+EOF
+chmod +x "$HOME/mac-setup/08-backups-321.zsh"
+"$HOME/mac-setup/08-backups-321.zsh"
+
+
+Fase 9: Pasos inevitablemente gráficos y lanzador rápido por enlaces del sistema
+
+Las protecciones de TCC (Transparency, Consent, and Control), el Secure Enclave y las políticas de consentimiento reforzadas en macOS 26.4 y macOS 27.3 impiden que un script de Terminal otorgue permisos de disco, modifique límites de firmware de batería o cree filtros de Concentración y disparadores de Atajos sin aprobación gráfica . La tabla siguiente resume cada paso gráfico inevitable en España junto con su ruta exacta y los matices técnicos propios de macOS 27.3 y la normativa europea.
+
+Bloque Acción gráfica obligatoria Ruta exacta en macOS 27.3 (España) Motivo técnico y matices macOS 27.3 / UE
+Permisos TCC críticos Conceder Acceso Total al Disco a Terminal.app, Arq.app, Pearcleaner.app (y Hazel si la usas); Gestión de apps a brew_autoupdate, ruby y Terminal.app; Accesibilidad a Raycast, Rectangle/AeroSpace y Espanso Ajustes del Sistema > Privacidad y seguridad > Acceso total al disco / Gestión de apps / Accesibilidad macOS 27.3 refuerza los avisos de Acceso Total y permite otorgar acceso solo a carpetas concretas o pedir permiso cada vez . Revisar tras cada actualización mayor .
+Seguridad en segundo plano Verificar activado Instalar automáticamente en Mejoras de seguridad en segundo plano y Archivos de datos del sistema y actualizaciones de seguridad Privacidad y seguridad > Mejoras de seguridad en segundo plano y General > Actualización de software > (i) Claves directas de com.apple.SoftwareUpdate obsoletas en macOS 26/27; verificación gráfica indispensable .
+Límite de carga 80 % Activar límite nativo al 80 % y desactivar Carga optimizada para evitar conflictos Ajustes del Sistema > Batería > Salud de la batería (i) > Límite de carga Nativo desde macOS 26.4 . Cada ~3 días macOS 27 ejecuta una calibración automática al 100 % por firmware (DOD0); es comportamiento previsto, no un fallo .
+Siri AI en España y DMA Activar Siri AI (beta) en español en el Mac; asumir no disponibilidad de Duplicación del iPhone Ajustes del Sistema > Siri > Activar Siri > Probar Siri AI (beta) En España macOS 27.2+ sí incluye Siri AI en español (a diferencia de iPhone/iPad bloqueados por DMA) . Duplicación del iPhone sigue bloqueada en la UE, aunque macOS 27.3 sí muestra Actividades en directo nativas del propio Mac (FaceTime, AirDrop, temporizadores) en la barra de menús .
+Apariencia Liquid Glass Ajustar el deslizador continuo de Liquid Glass hacia Tintado (mejor legibilidad) Ajustes del Sistema > Apariencia > Liquid Glass DisableSolarium dejó de funcionar tras macOS 26.1 . Para opacidad máxima usa Accesibilidad > Pantalla > Reducir transparencia .
+Safari 27.3 privacidad y UX Activar Global Privacy Control, Pestañas verticales y Modo oscuro adaptativo Safari > Ajustes > Avanzado > Global Privacy Control; barra lateral para pestañas verticales Novedades de macOS 27.3; Global Privacy Control llega desactivado de fábrica .
+Spotlight Portapapeles Elegir retención (30 min, 8 h o 7 días) o desactivarlo si usas Maccy/Raycast Ajustes del Sistema > Spotlight > Portapapeles Evita duplicar historiales sensibles; Maccy y Raycast ignoran copias ocultas de gestores de contraseñas .
+Concentración y Atajos Crear modos Trabajo y Personal con Filtros de concentración (Mail, Calendario, Safari) y automatizaciones con disparadores (carpeta, pantalla, captura, hora) Ajustes del Sistema > Concentración y app Atajos > Editar > Automatización macOS no ofrece CLI para crear filtros de Concentración ni disparadores personales (en macOS 27 se adjuntan dentro de cada atajo e incluyen Captura de pantalla y Notificaciones) .
+Ollama, Apps >1 GB e iCloud Desmarcar Start on login en Ollama; activar apps >1 GB en SSD externo APFS y marcar carpetas clave como Mantener descargado Icono Ollama en barra de menús; App Store > Ajustes > Descargar e instalar apps grandes en un disco separado; clic derecho en Finder sobre iCloud Drive Evita condiciones de carrera con local.ollama.env.plist  y protege el SSD de 512 GB usando un SSD externo APFS independiente del disco de Time Machine .
+Apps por defecto Cambiar navegador o editor por omisión sin diálogos encadenados Ajustes del Sistema > Escritorio y Dock > Navegador web por omisión o Finder > Obtener información > Abrir con > Cambiar todo Desde macOS 26.4 utiluti solicita confirmación gráfica por cada tipo de archivo reasignado .
+
+Para completar estos ajustes de forma guiada sin buscar menús a mano, ejecuta este lanzador basado en esquemas URL x-apple.systempreferences: (apuntando a los paneles madre estables, ya que Apple ha alterado identificadores concretos en macOS 26 y 27) :
+
+cat <<'EOF' > "$HOME/mac-setup/09-open-gui-steps.zsh"
+#!/usr/bin/env zsh
+set -euo pipefail
+
+open_pane() {
+  local title="$1"
+  local url="$2"
+  echo "\n>>> Abriendo: $title"
+  open "$url" 2>/dev/null || open -a "System Settings"
+  read -r "_?Completa este ajuste en la ventana de Ajustes y pulsa Intro para pasar al siguiente..."
+}
+
+open_pane "1. Acceso Total al Disco (Terminal, Arq, Pearcleaner)" \
+  "x-apple.systempreferences:com.apple.preference.security?Privacy_AllFiles"
+
+open_pane "2. Gestión de apps (añadir brew_autoupdate, ruby y Terminal)" \
+  "x-apple.systempreferences:com.apple.preference.security?Privacy_AppBundles"
+
+open_pane "3. Accesibilidad (Raycast, Rectangle/AeroSpace, Espanso)" \
+  "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility"
+
+open_pane "4. Privacidad y seguridad (Mejoras de seguridad en segundo plano + FileVault)" \
+  "x-apple.systempreferences:com.apple.settings.PrivacySecurity.extension"
+
+open_pane "5. Batería (Límite de carga nativo al 80 % y desactivar Carga optimizada)" \
+  "x-apple.systempreferences:com.apple.Battery-Settings.extension"
+
+open_pane "6. Siri (Activar Siri AI beta en español)" \
+  "x-apple.systempreferences:com.apple.Siri-Settings.extension"
+
+open_pane "7. Apariencia (Deslizador Liquid Glass hacia Tintado)" \
+  "x-apple.systempreferences:com.apple.Appearance-Settings.extension"
+
+open_pane "8. Spotlight (Ajustar o desactivar Historial del Portapapeles)" \
+  "x-apple.systempreferences:com.apple.Spotlight-Settings.extension"
+
+open_pane "9. Concentración (Crear modos Trabajo/Personal con Filtros y horarios)" \
+  "x-apple.systempreferences:com.apple.Focus-Settings.extension"
+
+echo "\nPara terminar: desmarca 'Start on login' en el menú de Ollama, activa Global Privacy Control en Safari y configura apps >1 GB en App Store."
+EOF
+chmod +x "$HOME/mac-setup/09-open-gui-steps.zsh"
+
+
+Fase 10: Verificación integral y scripts de reversión modular
+
+El despliegue se cierra con dos utilidades complementarias: una auditoría de solo lectura que verifica el estado real de cada componente configurado y un script de reversión modular capaz de deshacer limpiamente cualquier subsistema aislado sin reinstalar macOS.
+
+Script de verificación completa (10-verify-all.zsh)
+
+cat <<'EOF' > "$HOME/mac-setup/10-verify-all.zsh"
+#!/usr/bin/env zsh
+set -uo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)" 2>/dev/null || true
+
+ok()   { printf "  [OK]    %s\n" "$1"; }
+warn() { printf "  [AVISO] %s\n" "$1"; }
+fail() { printf "  [ERROR] %s\n" "$1"; }
+
+echo "================================================================="
+echo " AUDITORIA DE VERIFICACION - MACBOOK AIR M5 / macOS 27.3"
+echo "================================================================="
+
+# 1. Sistema y seguridad base
+echo "\n[1] Sistema, FileVault y actualizaciones"
+OS_VER=$(sw_vers -productVersion)
+OS_BLD=$(sw_vers -buildVersion)
+ok "macOS ${OS_VER} (${OS_BLD}) en $(sysctl -n machdep.cpu.brand_string)"
+
+if fdesetup status | grep -q "FileVault is On."; then
+  ok "FileVault activo (cifrado hardware XTS-AES-256 protegido por contraseña)"
+else
+  fail "FileVault está DESACTIVADO"
+fi
+
+if xcode-select -p >/dev/null 2>&1; then
+  ok "Xcode CLT presente en $(xcode-select -p)"
+else
+  fail "Xcode CLT no instalado"
+fi
+
+# 2. Endurecimiento PAM y Cortafuegos
+echo "\n[2] Touch ID para sudo y Cortafuegos"
+if [[ -f /etc/pam.d/sudo_local ]] && grep -q 'pam_tid.so' /etc/pam.d/sudo_local; then
+  ok "/etc/pam.d/sudo_local configurado con pam_tid.so"
+  grep -q 'pam_reattach.so.*ignore_ssh' /etc/pam.d/sudo_local \
+    && ok "pam_reattach.so presente con ignore_ssh (seguro para tmux/SSH)" \
+    || warn "pam_reattach.so no configurado (Touch ID no funcionará dentro de tmux)"
+else
+  fail "Touch ID para sudo no encontrado en /etc/pam.d/sudo_local"
+fi
+
+FW="/usr/libexec/ApplicationFirewall/socketfilterfw"
+FW_STATE=$("$FW" --getglobalstate 2>/dev/null || true)
+FW_STEALTH=$("$FW" --getstealthmode 2>/dev/null || true)
+[[ "$FW_STATE" == *"State = 1"* || "$FW_STATE" == *"State = 2"* ]] \
+  && ok "Cortafuegos activo ($FW_STATE)" || fail "Cortafuegos inactivo ($FW_STATE)"
+[[ "$FW_STEALTH" == *"is on"* || "$FW_STEALTH" == *"enabled"* ]] \
+  && ok "Modo invisible (Stealth) activo" || warn "Modo invisible no confirmado ($FW_STEALTH)"
+
+# 3. Aprovisionamiento y preferencias clave
+echo "\n[3] Homebrew, chezmoi y preferencias macOS 27"
+command -v brew >/dev/null && ok "Homebrew $(brew --version | head -n 1)" || fail "Homebrew ausente"
+command -v chezmoi >/dev/null && ok "chezmoi operativo (estado: $(chezmoi status | wc -l | tr -d ' ') cambios pendientes)" || fail "chezmoi ausente"
+
+SC_LOC=$(defaults read com.apple.screencapture location-screenshot 2>/dev/null || true)
+[[ -n "$SC_LOC" ]] && ok "Capturas macOS 27 (location-screenshot): $SC_LOC" || warn "location-screenshot no definido (usará Escritorio)"
+
+TM_MARGINS=$(defaults read com.apple.WindowManager EnableTiledWindowMargins 2>/dev/null || echo "unset")
+[[ "$TM_MARGINS" == "0" ]] && ok "Mosaico sin márgenes desperdiciados (EnableTiledWindowMargins=0)" || warn "EnableTiledWindowMargins=$TM_MARGINS"
+
+# 4. IA local (Ollama/MLX) y OrbStack
+echo "\n[4] IA local (Ollama MLX) y OrbStack"
+if launchctl print "gui/$(id -u)/local.ollama.env" >/dev/null 2>&1; then
+  ok "LaunchAgent local.ollama.env cargado"
+else
+  warn "LaunchAgent local.ollama.env no cargado"
+fi
+
+PORT_BIND=$(lsof -iTCP:11434 -sTCP:LISTEN -n -P 2>/dev/null || true)
+if [[ "$PORT_BIND" == *"127.0.0.1:11434"* || "$PORT_BIND" == *"[::1]:11434"* ]]; then
+  ok "Ollama escuchando solo en loopback local (127.0.0.1:11434)"
+elif [[ -n "$PORT_BIND" ]]; then
+  fail "Ollama expuesto fuera de loopback: $PORT_BIND"
+else
+  warn "Ollama no está escuchando en el puerto 11434 en este momento"
+fi
+
+if command -v ollama >/dev/null 2>&1; then
+  echo "    Modelos activos (verifica '100% GPU' cuando cargues un modelo):"
+  ollama ps 2>/dev/null | sed 's/^/    /' || true
+fi
+
+if command -v orb >/dev/null 2>&1; then
+  ok "OrbStack CLI disponible ($(orb config show 2>/dev/null | tr '\n' ' '))"
+else
+  warn "OrbStack CLI no inicializado aún"
+fi
+
+# 5. SSD 512 GB, memoria y mantenimiento
+echo "\n[5] SSD 512 GB, memoria y mantenimiento desatendido"
+FREE_GB=$(df -g /System/Volumes/Data | awk 'NR==2 {print $4}')
+(( FREE_GB >= 75 )) && ok "Espacio libre holgado en SSD interno: ${FREE_GB} GB" || warn "Espacio libre ajustado: ${FREE_GB} GB (margen práctico recomendado >=75 GB)"
+ok "Swap actual: $(sysctl -n vm.swapusage)"
+ok "$(memory_pressure | tail -n 1)"
+
+if brew autoupdate status 2>/dev/null | grep -qi "installed and running"; then
+  ok "homebrew-autoupdate activo en segundo plano"
+else
+  warn "homebrew-autoupdate inactivo o pendiente de confianza"
+fi
+
+launchctl print "gui/$(id -u)/local.mac.weekly-health" >/dev/null 2>&1 \
+  && ok "Agente semanal local.mac.weekly-health registrado" \
+  || warn "Agente semanal local.mac.weekly-health no cargado"
+
+# 6. Copias de seguridad 3-2-1
+echo "\n[6] Copias de seguridad 3-2-1"
+if tmutil destinationinfo 2>/dev/null | grep -q "Name"; then
+  ok "Destino Time Machine configurado:"
+  tmutil destinationinfo | grep -E 'Name|Kind|Mount Point' | sed 's/^/    /'
+else
+  warn "Aún no hay disco o recurso SMB registrado en Time Machine"
+fi
+if command -v arqc >/dev/null 2>&1; then
+  ok "CLI de Arq 7 (arqc) disponible; planes configurados:"
+  arqc listBackupPlans 2>/dev/null | sed 's/^/    /' || true
+fi
+EOF
+chmod +x "$HOME/mac-setup/10-verify-all.zsh"
+"$HOME/mac-setup/10-verify-all.zsh"
+
+Script de reversión modular (99-rollback.zsh)
+
+Cada módulo restablece exactamente sus cambios mediante defaults delete , launchctl bootout , borrado de /etc/pam.d/sudo_local  o retirada limpia de OrbStack junto con enlaces simbólicos huérfanos en /usr/local/bin , preservando siempre tus archivos personales y manteniendo FileVault intacto salvo decisión explícita aparte.
+
+cat <<'EOF' > "$HOME/mac-setup/99-rollback.zsh"
+#!/usr/bin/env zsh
+set -uo pipefail
+
+eval "$(/opt/homebrew/bin/brew shellenv)" 2>/dev/null || true
+
+rollback_defaults() {
+  echo ">>> Revirtiendo preferencias defaults a valores de fábrica de macOS..."
+  defaults delete NSGlobalDomain AppleShowAllExtensions 2>/dev/null || true
+  defaults delete com.apple.finder AppleShowAllFiles 2>/dev/null || true
+  defaults delete com.apple.finder ShowPathbar 2>/dev/null || true
+  defaults delete com.apple.finder ShowStatusBar 2>/dev/null || true
+  defaults delete com.apple.finder _FXShowPosixPathInTitle 2>/dev/null || true
+  defaults delete com.apple.finder FXDefaultSearchScope 2>/dev/null || true
+  defaults delete com.apple.finder NewWindowTarget 2>/dev/null || true
+  defaults delete com.apple.finder NewWindowTargetPath 2>/dev/null || true
+  defaults delete com.apple.finder FXPreferredViewStyle 2>/dev/null || true
+  defaults delete com.apple.finder QLEnableTextSelection 2>/dev/null || true
+  defaults delete NSGlobalDomain QLPanelAnimationDuration 2>/dev/null || true
+  defaults delete com.apple.desktopservices DSDontWriteNetworkStores 2>/dev/null || true
+  defaults delete com.apple.desktopservices DSDontWriteUSBStores 2>/dev/null || true
+
+  defaults delete com.apple.dock autohide 2>/dev/null || true
+  defaults delete com.apple.dock autohide-delay 2>/dev/null || true
+  defaults delete com.apple.dock show-recents 2>/dev/null || true
+  defaults delete com.apple.dock expose-group-apps 2>/dev/null || true
+  defaults delete com.apple.dock expose-animation-duration 2>/dev/null || true
+  defaults delete com.apple.dock mru-spaces 2>/dev/null || true
+
+  defaults delete com.apple.WindowManager EnableTiledWindowMargins 2>/dev/null || true
+  defaults delete com.apple.WindowManager EnableTopDragToRestore 2>/dev/null || true
+  defaults delete com.apple.WindowManager TilingWindowPreviewDelay 2>/dev/null || true
+  defaults delete NSGlobalDomain NSWindowShouldDragOnGesture 2>/dev/null || true
+  defaults delete NSGlobalDomain NSWindowResizeTime 2>/dev/null || true
+
+  defaults delete NSGlobalDomain KeyRepeat 2>/dev/null || true
+  defaults delete NSGlobalDomain InitialKeyRepeat 2>/dev/null || true
+  defaults delete NSGlobalDomain AppleKeyboardUIMode 2>/dev/null || true
+  defaults delete NSGlobalDomain ApplePressAndHoldEnabled 2>/dev/null || true
+  defaults delete com.apple.AppleMultitouchTrackpad DragLock 2>/dev/null || true
+  defaults delete com.apple.AppleMultitouchTrackpad Dragging 2>/dev/null || true
+  defaults delete com.apple.AppleMultitouchTrackpad TrackpadThreeFingerDrag 2>/dev/null || true
+  defaults delete com.apple.AppleMultitouchTrackpad Clicking 2>/dev/null || true
+  defaults delete com.apple.driver.AppleBluetoothMultitouch.trackpad Clicking 2>/dev/null || true
+  defaults -currentHost delete NSGlobalDomain com.apple.mouse.tapBehavior 2>/dev/null || true
+
+  defaults delete com.apple.screencapture location-screenshot 2>/dev/null || true
+  defaults delete com.apple.screencapture location 2>/dev/null || true
+
+  sudo pmset -b lowpowermode 0 2>/dev/null || true
+  killall Finder Dock SystemUIServer WindowManager 2>/dev/null || true
+  echo "Preferencias defaults revertidas. (Para restaurar el Dock completo: defaults delete com.apple.dock && killall Dock)"
+  echo "Comprueba tiempos de reposo con 'pmset -g'."
+}
+
+rollback_touchid() {
+  echo ">>> Eliminando /etc/pam.d/sudo_local (sudo volverá a pedir contraseña)..."
+  sudo rm -f /etc/pam.d/sudo_local
+  sudo -k
+}
+
+rollback_firewall() {
+  echo ">>> Desactivando modo invisible y cortafuegos (socketfilterfw)..."
+  FW="/usr/libexec/ApplicationFirewall/socketfilterfw"
+  sudo "$FW" --setstealthmode off
+  sudo "$FW" --setglobalstate off
+  "$FW" --getglobalstate
+  "$FW" --getstealthmode
+}
+
+rollback_ollama_env() {
+  echo ">>> Eliminando LaunchAgent de entorno de Ollama y variables en sesión..."
+  PLIST="$HOME/Library/LaunchAgents/local.ollama.env.plist"
+  launchctl bootout "gui/$(id -u)/local.ollama.env" 2>/dev/null || true
+  rm -f "$PLIST"
+  for v in OLLAMA_HOST OLLAMA_FLASH_ATTENTION OLLAMA_KV_CACHE_TYPE OLLAMA_CONTEXT_LENGTH OLLAMA_KEEP_ALIVE OLLAMA_MODELS; do
+    launchctl unsetenv "$v" 2>/dev/null || true
+  done
+  sudo sysctl iogpu.wired_limit_mb=0 2>/dev/null || true
+  echo "Variables de Ollama limpiadas. Reinicia Ollama.app para volver a sus valores por defecto."
+}
+
+rollback_autoupdate() {
+  echo ">>> Desinstalando homebrew-autoupdate y agente semanal launchd..."
+  brew autoupdate delete 2>/dev/null || true
+  brew untap domt4/autoupdate 2>/dev/null || true
+  launchctl bootout "gui/$(id -u)/local.mac.weekly-health" 2>/dev/null || true
+  rm -f "$HOME/Library/LaunchAgents/local.mac.weekly-health.plist"
+}
+
+rollback_orbstack() {
+  echo ">>> Desinstalando OrbStack y limpiando contexto Docker y enlaces rotos..."
+  docker context use default 2>/dev/null || true
+  docker context rm orbstack 2>/dev/null || true
+  orb stop 2>/dev/null || true
+  brew uninstall --cask orbstack 2>/dev/null || true
+  rm -rf "$HOME/.orbstack" "$HOME/Library/Group Containers/HUAQ24HBR6.dev.orbstack"
+  for b in docker docker-compose kubectl orb orbctl docker-credential-osxkeychain; do
+    if [[ -L "/usr/local/bin/$b" && ! -e "/usr/local/bin/$b" ]]; then
+      sudo rm -f "/usr/local/bin/$b"
+    fi
+  done
+  echo "OrbStack eliminado limpiamente."
+}
+
+case "${1:-}" in
+  --defaults)    rollback_defaults ;;
+  --touchid)     rollback_touchid ;;
+  --firewall)    rollback_firewall ;;
+  --ollama-env)  rollback_ollama_env ;;
+  --autoupdate)  rollback_autoupdate ;;
+  --orbstack)    rollback_orbstack ;;
+  --all)
+    rollback_defaults
+    rollback_touchid
+    rollback_firewall
+    rollback_ollama_env
+    rollback_autoupdate
+    echo "\nReversión completa finalizada (OrbStack, FileVault, Homebrew y backups intactos por seguridad)."
+    ;;
+  *)
+    echo "Uso: $0 [--defaults | --touchid | --firewall | --ollama-env | --autoupdate | --orbstack | --all]"
+    exit 1
+    ;;
+esac
+EOF
+chmod +x "$HOME/mac-setup/99-rollback.zsh"
+
+Como cautela final al gestionar actualizaciones y desinstalaciones a largo plazo, evita ejecutar brew uninstall --zap ollama-app si algún día retiras el cask de Ollama: la lista --zap de ese paquete incluye ~/.ollama y eliminaría todos los modelos descargados, por lo que basta con brew uninstall --cask ollama-app si deseas conservar tus pesos locales . De igual forma, edita tus archivos de configuración mediante chezmoi edit --apply <archivo> y audita periódicamente diferencias con chezmoi diff para mantener sincronizado tu repositorio reproducible .
+
+
+you asked
+
+message time: 2026-12-17 14:20:59
+
+Ponme un paso a paso para implementar lo anterior
+
+
+gemini response
+
+Aquí tienes la hoja de ruta exacta paso a paso para aplicar el manual anterior de principio a fin sin errores ni bloqueos (calcula entre 45 y 60 minutos en total, sobre todo por las descargas de aplicaciones y modelos de IA). Solo tienes que ir copiando y pegando en Terminal el bloque de cada fase del manual anterior en el orden que se indica abajo.
+
+
+Paso 0: Preparación previa (5 minutos, antes de lanzar ningún script)
+
+Conecta el cargador: en España el MacBook Air M5 no incluye adaptador de corriente en la caja, así que conéctalo con un cargador USB-PD de al menos 30 W (13 pulgadas) o 35 W (15 pulgadas), o de 70 W o más para carga rápida .
+Actualiza primero a macOS 27.3 Golden Gate: ve a Ajustes del Sistema > General > Actualización de software e instala la actualización y reinicia . Hazlo ahora porque en Apple Silicon las actualizaciones del sistema requieren la contraseña de un Propietario de Volumen y ningún script desatendido puede aplicarlas por sí solo .
+Abre Terminal: pulsa ⌘ + Espacio, escribe Terminal y pulsa Intro .
+Concede Acceso Total al Disco a Terminal: ve a Ajustes del Sistema > Privacidad y seguridad > Acceso total al disco, añade y activa Terminal, y reinicia la aplicación cuando te lo solicite . Esto evita fallos silenciosos con tmutil y ajustes protegidos .
+Crea las carpetas de trabajo pegando esto en Terminal:
+
+mkdir -p "$HOME/mac-setup" "$HOME/.local/bin" "$HOME/.local/log"
+cd "$HOME/mac-setup"
+
+
+Paso 1: Seguridad base, Xcode CLT y FileVault (Fase 1)
+
+Copia y pega en Terminal el bloque de la Fase 1 (01-base-security.zsh). (Opcional: antes de ejecutarlo, cambia AirM5-Workstation por el nombre neutro que prefieras).
+Introduce tu contraseña de administrador cuando sudo te la pida. El script instalará las Xcode Command Line Tools, comprobará actualizaciones y auditará si hay aplicaciones exclusivas de Intel .
+Momento crítico (FileVault): si FileVault estaba apagado, el script lo activará con -outputplist y mostrará en pantalla tu Clave de Recuperación Personal (un paso necesario porque desde macOS Tahoe el comando básico puede ocultarla) . Guárdala fuera del Mac (en tu gestor de contraseñas o en papel seguro) antes de pulsar Intro, ya que perder la contraseña y esa clave supone la pérdida definitiva de tus datos en Apple Silicon .
+
+
+Paso 2: Instalar Homebrew, chezmoi y todas las apps (Fase 2)
+
+Pega y ejecuta el bloque de la Fase 2 (02-bootstrap-brew-chezmoi.zsh).
+Espera a que termine de instalar Homebrew en /opt/homebrew, chezmoi y el Brewfile completo (incluidos ollama-app en formato cask para evitar el fallo #329058 de la fórmula en Apple Silicon, orbstack, raycast, rectangle, maccy, espanso, pearcleaner, brave-browser, topgrade, smartmontools, dockutil y pam-reattach) .(Opcional) Si prefieres AeroSpace en vez de Rectangle, o tienes licencia de Hazel o Arq 7, podrás descomentar esas líneas luego en $(chezmoi source-path)/Brewfile y ejecutar chezmoi apply .
+
+
+Paso puente obligatorio antes de seguir: abre una vez desde /Applications tanto Ollama.app (acepta el aviso de administrador para instalar el comando ollama en tu PATH y luego desmarca Start on login en su icono de la barra de menús) como OrbStack.app (completa su asistente inicial) .
+
+
+Paso 3: Preferencias de macOS 27, Dock y energía (Fase 3)
+
+Cierra Ajustes del Sistema y pega en Terminal el bloque de la Fase 3 (03-macos-defaults.zsh).
+Este script configura Finder, un Dock limpio con dockutil (incluyendo la carpeta /Applications, ya que macOS 27 no recuperó el Launchpad clásico), el mosaico nativo sin márgenes (EnableTiledWindowMargins), el trackpad (toque para clic y arrastre con tres dedos) y las capturas en ~/Pictures/Screenshots mediante la nueva clave location-screenshot de macOS 27 .Nota de teclado: si utilizas un teclado ANSI (estadounidense) y mantienes pulsadas las vocales para sacar tildes, borra o comenta la línea ApplePressAndHoldEnabled -bool false; en el teclado ISO español no molesta porque tiene tecla física de tilde .
+
+
+Paso 4: Touch ID para sudo y cortafuegos (Fase 4)
+
+Medida de seguridad obligatoria: antes de ejecutar nada, abre una segunda ventana de Terminal (⌘ + N), ejecuta sudo -s, introduce tu contraseña y déjala abierta . Si hubiera cualquier error al escribir /etc/pam.d/sudo_local, esa ventana root te permite borrar el archivo sin quedarte bloqueado .
+En la primera ventana, pega y ejecuta el bloque de la Fase 4 (04-hardening.zsh).
+Cuando te pregunte si tienes abierta la sesión root de respaldo, pulsa Intro. El script configurará Touch ID persistente en /etc/pam.d/sudo_local (con pam_reattach.so ignore_ssh para tmux) y encenderá el cortafuegos y el modo invisible mediante socketfilterfw, ya que en macOS 27 vienen apagados por defecto .
+Al ejecutarse sudo -v, comprueba que sale el aviso biométrico de Touch ID, pon el dedo en el sensor y, solo cuando funcione, cierra la segunda ventana root .
+
+
+Paso 5: IA local (Ollama/MLX) y OrbStack (Fase 5)
+
+Confirma que ya hiciste el punto 3 del Paso 2 (abrir Ollama y OrbStack una vez, y desmarcar Start on login en Ollama para evitar carreras de arranque con el LaunchAgent) .
+Pega y ejecuta el bloque de la Fase 5 (05-ai-orbstack-productivity.zsh).
+Creará el agente persistente local.ollama.env.plist (con Flash Attention, caché KV q8_0, contexto 16384, OLLAMA_KEEP_ALIVE=5m y escucha solo en 127.0.0.1), descargará los modelos adaptados a tus 24 GB (gemma4:12b-mlx, gemma4:26b-nvfp4 y nomic-embed-text) y acotará OrbStack a 8 GB de RAM y 4 núcleos de CPU .Consejo de espacio: los tres modelos suman algo más de 24 GB . Si prefieres reservar más espacio en tu SSD de 512 GB, comenta ollama pull gemma4:26b-nvfp4 antes de lanzar el script o cambia la carpeta de modelos a un SSD externo APFS desde los ajustes de la app Ollama .
+
+
+Paso 6: Control del SSD de 512 GB y utilidades en ~/.local/bin (Fase 6)
+
+Pega y ejecuta el bloque de la Fase 6 (06-ssd-storage-health.zsh). Instalará los comandos ssd-health-log (línea base NVMe real con smartctl), thin-apfs-snapshots, icloud-evict-folder (brctl evict) y link-external-ai-ssd, y guardará tu primera medición de salud del SSD .
+Añade ~/.local/bin a tu PATH para poder invocar esas utilidades desde cualquier carpeta sin escribir la ruta completa:
+
+grep -q '$HOME/.local/bin' "$HOME/.zshrc" || echo 'export PATH="$HOME/.local/bin:$PATH"' >> "$HOME/.zshrc"
+source "$HOME/.zshrc"
+chezmoi add "$HOME/.zshrc"
+
+
+Paso 7: Mantenimiento automático (Fase 7)
+
+Pega y ejecuta el bloque de la Fase 7 (07-unattended-maintenance.zsh).
+Dejará activo homebrew-autoupdate todos los días a las 13:00 solo cuando estés enchufado (--ac-only), creará ~/.config/topgrade.toml (con system desactivado para no atascarse y volcando tu Brewfile automáticamente al finalizar) y registrará el informe semanal de salud para los domingos a las 11:00 .
+
+
+Paso 8: Copias de seguridad 3-2-1 (Fase 8)
+
+Pega y ejecuta el bloque de la Fase 8 (08-backups-321.zsh). No borra ningún disco: solo excluye cachés y modelos regenerables de Time Machine e instala el asistente setup-tm-encrypted-disk.
+Configura tu copia local (Time Machine cifrado):Con disco externo dedicado: conéctalo, consulta su identificador externo con diskutil list external (comprueba dos veces que no sea disk0) y ejecuta setup-tm-encrypted-disk diskX TM-AirM5 . Cuando termine, expúlsalo con diskutil eject "/Volumes/TM-AirM5", reconéctalo, introduce tu contraseña en el cuadro de macOS y marca Recordar esta contraseña para que las copias corran solas .
+Con NAS en red: usa exclusivamente SMB (macOS 27 eliminó AFP) ejecutando sudo tmutil setdestination -a 'smb://usuario@IP_DEL_NAS/TimeMachine' y sudo tmutil enable && tmutil startbackup .
+
+
+Configura tu copia en la nube: recuerda que iCloud Drive sincroniza archivos pero no es una copia de seguridad . Si eliges Arq 7 + Backblaze B2 / IDrive e2 o Arq Premium, instala brew install --cask arq y crea tu plan cifrado desde la app (o instala Backblaze Personal si vas a respaldar varios terabytes en discos externos) .
+
+
+Paso 9: Completar los ajustes gráficos obligatorios (Fase 9)
+
+Pega en Terminal el bloque de la Fase 9 (09-open-gui-steps.zsh) para crear el lanzador guiado y ejecútalo ahora:
+
+"$HOME/mac-setup/09-open-gui-steps.zsh"
+
+El script abrirá uno a uno los paneles de Ajustes del Sistema y esperará a que pulses Intro tras completar cada pantalla . Marca en cada una:Acceso total al disco: confirma Terminal y añade Pearcleaner, Arq (y Hazel si la usas) .
+Gestión de apps: añade ~/Library/Application Support/com.github.domt4.homebrew-autoupdate/brew_autoupdate, ruby y Terminal.app para que las apps actualizadas no desaparezcan del Dock .
+Accesibilidad: activa Raycast, Rectangle (o AeroSpace) y Espanso .
+Privacidad y seguridad: entra en Mejoras de seguridad en segundo plano y comprueba que Instalar automáticamente esté activado (y en General > Actualización de software > (i) que Instalar archivos de datos del sistema y actualizaciones de seguridad también lo esté) .
+Batería: entra en el botón de información de Salud de la batería, fija el Límite de carga al 80 % y desactiva Carga optimizada para que no entren en conflicto (es normal que macOS 27 cargue al 100 % durante unas horas cada ~3 días por su calibración DOD0) .
+Siri: con el idioma del sistema y de Siri en español, pulsa Probar Siri AI (beta) (disponible en España en Mac desde macOS 27.2) .
+Apariencia: desliza Liquid Glass hacia Tintado si prefieres texto más legible .
+Spotlight: ajusta la retención del portapapeles (30 min, 8 h o 7 días) o desactívalo si vas a usar Maccy o Raycast .
+Concentración: crea tus modos Trabajo y Personal con horario/ubicación y Filtros de concentración para Mail, Calendario y Safari .
+
+
+Tres remates rápidos fuera de Ajustes:En Safari > Ajustes > Avanzado, activa Global Privacy Control (viene apagado por defecto), y activa las pestañas verticales o el modo oscuro adaptativo si los deseas .
+En Finder > iCloud Drive, haz clic derecho > Mantener descargado en tus carpetas activas de trabajo . (Y si usas un SSD externo APFS, activa en App Store > Ajustes la descarga de apps >1 GB a un disco independiente) .
+En la app Atajos, crea tus automatizaciones (carpeta, monitor externo, captura) desde Editar > Automatización .
+
+
+Paso 10: Reiniciar, verificar todo y guardar tu respaldo (Fase 10)
+
+Reinicia el MacBook Air (o cierra sesión y vuelve a entrar) para que entren en vigor el arrastre con tres dedos, la repetición rápida de teclado y el arranque limpio del LaunchAgent de Ollama .
+Crea el script de reversión copiando el bloque 99-rollback.zsh de la Fase 10, para tener a mano la opción de deshacer cualquier módulo concreto si algo no te convence (por ejemplo, ~/mac-setup/99-rollback.zsh --defaults).
+Copia y ejecuta el bloque 10-verify-all.zsh de la Fase 10 y revisa que todos los apartados salgan en [OK].
+Haz una prueba rápida de IA local para confirmar la aceleración completa en GPU :
+
+ollama run gemma4:12b-mlx "Responde en una línea: ¿estás funcionando?"
+ollama ps
+
+(En la salida de ollama ps, la columna PROCESSOR debe mostrar 100% GPU) .
+
+Guarda tu configuración en Git privado para poder clonar este Mac en el futuro con un solo comando :
+
+chezmoi cd
+git init
+git add -A
+git commit -m "Configuración inicial MacBook Air M5 macOS 27.3"
+
+Cuando conectes ese repositorio local a un repositorio privado en GitHub o GitLab (git remote add origin ... && git push -u origin main), toda tu configuración quedará respaldada y replicable . A partir de ahí, solo tendrás que ejecutar topgrade cuando quieras actualizar tu entorno bajo demanda y consultar los informes semanales en ~/.local/log/ .
+
+
+you asked
+
+message time: 2026-12-17 14:50:30
+
+Cuéntame en audio lo que has ido haciendo.
+
+
+gemini response
+
+No puedo ayudarte con preguntas sobre el Resumen de audio en este momento.
+
+
+you asked
+
+message time: 2026-12-17 15:29:01
+
+dime como importar lo que hamos hablado en la conversación https://share.gemini.google/86ybch8l8ubJ a esta para unificar las dos
+
+
+gemini response
+
+No puedo abrir ni leer directamente el enlace [https://share.gemini.google/86ybch8l8ubJ](https://share.gemini.google/86ybch8l8ubJ), y Gemini tampoco ofrece todavía una función nativa para fusionar dos conversaciones propias en un único hilo (cada chat funciona como una sesión independiente, y la herramienta nativa de importar historial en Ajustes está pensada para traer chats de otras aplicaciones de IA como ChatGPT o Claude, no para combinar dos chats de Gemini entre sí) .
+
+Para traer aquí todo lo que hablaste en esa conversación y unificar ambas, estas son las tres formas más rápidas y fiables:
+
+1. Aprovechar el enlace compartido que ya tienes (la más rápida)
+
+Abrir un enlace público (share.gemini.google/...) muestra la conversación entera en una sola página estática y limpia, sin menús ni barras laterales :
+
+Opción A — Guardar como PDF y adjuntarlo aquí (recomendada): abre [https://share.gemini.google/86ybch8l8ubJ](https://share.gemini.google/86ybch8l8ubJ) en una pestaña nueva de Safari o Chrome (incluso en ventana privada), pulsa ⌘ + P en tu Mac, elige Guardar como PDF y sube ese archivo PDF directamente a este chat .
+Opción B — Copiar y pegar todo: abre el enlace en el navegador, pulsa ⌘ + A para seleccionar todo el texto, ⌘ + C para copiarlo y pégalo aquí . (Ten en cuenta que si hay muchos bloques de código o tablas, el copiado manual puede desordenar algo el formato ).
+
+2. Pedir un resumen estructurado en el chat original (ideal si la conversación es muy larga)
+
+Si el otro hilo tiene muchos mensajes y solo quieres unificar lo esencial sin ruido:
+
+Abre la conversación original y pide a Gemini: "Resume en una sola respuesta estructurada todo lo que hemos acordado en este chat: contexto, decisiones, comandos y conclusiones clave para trasladarlo a otra conversación." 
+Copia esa única respuesta y pégala aquí, o pulsa Compartir y exportar > Exportar a Documentos debajo de esa respuesta para guardarla en Google Docs y adjuntar ese documento desde Google Drive . (Es importante condensarlo primero en una sola respuesta porque el botón nativo de exportar a Docs normalmente solo exporta una respuesta individual y no todo el historial con tus preguntas ).
+
+3. Exportar a Markdown si tiene mucho código o tablas
+
+Si esa conversación es extensa y contiene scripts o tablas que quieres conservar intactas, puedes usar una extensión de navegador como AI Chat Exporter o Gemini Chat Exporter para descargar todo el hilo en un archivo Markdown (.md) —conserva el formato y el código mejor que el texto plano— y adjuntar ese archivo .md aquí .
+
+
+Dos notas útiles:
+
+Sobre la función «Memoria» de Gemini: aunque en cuentas personales de Google (+18 años, con la Actividad en las aplicaciones de Gemini activada) existe la opción Ajustes > Personal Intelligence > Memoria para que Gemini recuerde contexto de chats anteriores, sirve para recordar preferencias generales —no fusiona conversaciones completas al detalle, no funciona en Gems ni en chats temporales y su disponibilidad en Europa ha sido escalonada— . Para unificar las dos charlas con precisión, lo mejor es pegar el contenido o subir el PDF/Markdown.
+Privacidad del enlace público: en cuentas personales, cualquier persona con el enlace share.gemini.google/... puede ver su contenido (caduca a los 6 meses por defecto) . En cuanto copies el texto o guardes el PDF, puedes eliminar el enlace desde Ajustes y ayuda > Tus enlaces públicos .
+
+En cuanto pegues aquí el texto o adjuntes el PDF, archivo .md o Google Doc de esa conversación, indícame cómo quieres combinarlo y lo unifico todo en un único plan o informe.
+
+
+you asked
+
+message time: 2026-12-17 15:31:48
+
+que diferencias hay entre la conversación de setup macbook m5 y esta de configuración eficiente de macbook
+
+
+gemini response
+
+No puedo indicarte las diferencias exactas todavía porque no tengo acceso a tu otra conversación («Setup MacBook M5») ni puedo abrir el enlace compartido ([https://share.gemini.google/86ybch8l8ubJ](https://share.gemini.google/86ybch8l8ubJ)): cada chat funciona de forma aislada y no puedo leer su contenido hasta que lo traigas aquí.
+
+Para que puedas compararla tú mismo a simple vista —o decidir qué partes quieres traer—, esto es exactamente lo que incluye esta conversación («Configuración eficiente de MacBook»):
+
+Contexto y hardware específico: centrada en un MacBook Air M5 con 24 GB de RAM y 512 GB de SSD ejecutando macOS 27.3 Golden Gate en España (incluyendo avisos prácticos como la ausencia de cargador en la caja en España, Siri AI ya disponible en español en Mac frente al bloqueo de Duplicación del iPhone por la DMA y el fin general de Rosetta 2 en macOS 28) .
+Enfoque 100 % automatizable y reproducible: en lugar de configurar menús uno a uno, construye el sistema como código mediante Homebrew 7.0 + Brewfile + chezmoi para poder replicar tu Mac en el futuro con un solo comando .
+Bloque de 10 scripts ejecutables (zsh) + guía paso a paso:Base y seguridad (01): nombre neutro del equipo (scutil), instalación desatendida de Xcode CLT, activación de FileVault con -outputplist para no perder la clave de recuperación y auditoría de apps Intel .
+Software ligero ARM64 (02): ollama-app (en cask para esquivar el fallo reciente de la fórmula), orbstack en vez de Docker Desktop, raycast, rectangle, maccy, espanso, pearcleaner, brave-browser, topgrade, smartmontools, dockutil y pam-reattach .
+Preferencias adaptadas a macOS 27 (03): ajustes defaults write actualizados (como la nueva clave location-screenshot para capturas en macOS 27, mosaico sin márgenes, Finder, Dock, trackpad con arrastre de 3 dedos y energía con pmset) .
+Endurecimiento (04): Touch ID persistente para sudo (/etc/pam.d/sudo_local + soporte para tmux), cortafuegos y modo invisible con socketfilterfw y auditoría de procesos en segundo plano (sfltool dumpbtm) .
+IA local y contenedores (05): LaunchAgent persistente para Ollama sobre MLX (gemma4:12b-mlx, gemma4:26b-nvfp4, nomic-embed-text) con caché KV cuantizada y límites conservadores de RAM/CPU para OrbStack .
+SSD de 512 GB, mantenimiento y copias 3-2-1 (06–08): registro de salud NVMe (smartctl), adelgazamiento de instantáneas APFS (tmutil), desalojo seguro de iCloud (brctl evict), actualizaciones desatendidas (homebrew-autoupdate y topgrade), Time Machine APFS cifrado (-role T) o SMB (sin AFP) y capa en la nube con Arq 7 / Backblaze .
+Pasos gráficos obligatorios, verificación y reversión (09, 10 y 99): lanzador de paneles de Ajustes (permisos TCC, límite nativo de carga al 80 %, Liquid Glass tintado, Safari 27.3 con Global Privacy Control, Concentración y Atajos), script de auditoría (10-verify-all.zsh) y script de reversión modular (99-rollback.zsh) .
+
+¿Cómo ver las diferencias exactas ahora mismo?
+Abre el enlace de «Setup MacBook M5» en tu navegador, guárdalo como PDF (⌘ + P > Guardar como PDF) y súbelo aquí (o pega directamente su texto o un resumen). En cuanto lo hagas, te preparo una tabla comparativa punto por punto indicando:
+
+Qué tiene «Setup MacBook M5» que falta aquí (y viceversa).
+Si hay recomendaciones o comandos contradictorios y cuál conviene más en macOS 27.3.
+Una versión unificada con lo mejor de ambas conversaciones.
+
+Powered by AI Exporter (https://saveai.net)

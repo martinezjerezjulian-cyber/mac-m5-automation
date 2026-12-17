@@ -1,0 +1,33 @@
+# ==============================================================================
+# Brewfile Unificado y Seguro — MacBook Air M5 (24 GB / 512 GB / macOS 27.3)
+# ==============================================================================
+
+tap "domt4/autoupdate"
+
+# --- Base, dotfiles, mantenimiento y salud SSD ---
+brew "git"
+brew "chezmoi"
+brew "smartmontools"
+brew "dockutil"
+brew "pam-reattach"
+brew "topgrade"
+brew "pinentry-mac"
+
+# --- Stack CLI (Python, entornos, sincronización y limpieza) ---
+brew "uv"
+brew "direnv"
+brew "rclone"
+brew "fdupes"
+
+# --- IA local y virtualización eficiente (100 % ARM64) ---
+cask "ollama-app"
+cask "orbstack"
+cask "utm"
+
+# --- Productividad, desarrollo y conocimiento ---
+cask "raycast"
+cask "pearcleaner"
+cask "visual-studio-code"
+cask "obsidian"
+cask "zotero"
+cask "brave-browser"
